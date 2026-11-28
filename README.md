@@ -19,10 +19,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-11-28** — merged PR [#3235](https://github.com/ZacSweers/metro/pull/3235) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Resolve a qualified `@Inject` class for requests with no qualifier in the IDEA plugin"
 
 **2026-11-28** — merged PR [#3233](https://github.com/ZacSweers/metro/pull/3233) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Encode and render unsigned qualifier arguments as unsigned numbers"
-
-**2026-11-27** — opened PR [#3234](https://github.com/ZacSweers/metro/pull/3234) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Report an error when a Set or Map key has both a whole binding and multibinding contributions"
-
-**2026-11-27** — merged PR [#3233](https://github.com/ZacSweers/metro/pull/3233) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Encode and render unsigned qualifier arguments as unsigned numbers"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
