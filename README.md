@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-11-26** — created branch `z/inheritedImplicitClassKey` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-11-26** — created branch `z/parentBindingOverridesIdea` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-11-26** — created branch `z/kotlinArgumentDiagnostics` on [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing)
 
 **2026-11-26** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
@@ -11,10 +15,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-11-26** — created branch `z/parentBindingOverrides` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-11-28** — merged PR [#665](https://github.com/ZacSweers/FieldSpottr/pull/665) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-11-28** — merged PR [#665](https://github.com/ZacSweers/FieldSpottr/pull/665) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-11-28** — merged PR [#3235](https://github.com/ZacSweers/metro/pull/3235) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Resolve a qualified `@Inject` class for requests with no qualifier in the IDEA plugin"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
