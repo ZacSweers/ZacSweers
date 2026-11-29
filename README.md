@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-11-29** — opened PR [#668](https://github.com/ZacSweers/FieldSpottr/pull/668) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
 **2026-11-29** — merged PR [#667](https://github.com/ZacSweers/FieldSpottr/pull/667) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "CachingQueryStore fixes"
 
 **2026-11-29** — merged PR [#3234](https://github.com/ZacSweers/metro/pull/3234) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Report an error when a Set or Map key has both a whole binding and multibinding contributions"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-11-28** — merged PR [#30](https://github.com/ZacSweers/kempt/pull/30) to [ZacSweers/kempt](https://github.com/ZacSweers/kempt): "Big simplification pass"
 
 **2026-11-26** — created branch `z/testRefreshModeIsolation` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-11-28** — merged PR [#30](https://github.com/ZacSweers/kempt/pull/30) to [ZacSweers/kempt](https://github.com/ZacSweers/kempt): "Big simplification pass"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
