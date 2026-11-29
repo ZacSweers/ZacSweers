@@ -4,17 +4,17 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-11-28** — opened PR [#30](https://github.com/ZacSweers/kempt/pull/30) to [ZacSweers/kempt](https://github.com/ZacSweers/kempt): "Big simplification pass"
+
+**2026-11-28** — opened PR [#3237](https://github.com/ZacSweers/metro/pull/3237) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Let graph functions create @AssistedInject classes and factory-less graph extensions"
+
+**2026-11-28** — merged PR [#29](https://github.com/ZacSweers/kempt/pull/29) to [ZacSweers/kempt](https://github.com/ZacSweers/kempt): "Add kempt-core for reusable formatter APIs"
+
 **2026-11-26** — created branch `z/inheritedImplicitClassKey` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-11-26** — created branch `z/parentBindingOverridesIdea` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-11-26** — created branch `z/kotlinArgumentDiagnostics` on [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing)
-
-**2026-11-26** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-11-26** — created branch `z/parentBindingOverrides` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-11-28** — merged PR [#665](https://github.com/ZacSweers/FieldSpottr/pull/665) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
