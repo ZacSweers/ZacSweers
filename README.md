@@ -4,7 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-11-29** — Could not load GitHub activity. Please check back later.
+**2026-11-27** — created branch `z/derivedBindingStars` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-11-29** — opened PR [#3240](https://github.com/ZacSweers/metro/pull/3240) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Add an IDE intention that converts a graph extension to a standalone graph"
+
+**2026-11-29** — opened PR [#3239](https://github.com/ZacSweers/metro/pull/3239) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Add a Gradle task that generates graph dependencies interfaces for graph extensions"
+
+**2026-11-27** — created branch `automation/update-availability-45965629428` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
+**2026-11-29** — merged PR [#668](https://github.com/ZacSweers/FieldSpottr/pull/668) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-11-27** — created branch `z/overrideRepositoryContent` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-11-29** — merged PR [#668](https://github.com/ZacSweers/FieldSpottr/pull/668) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-11-29** — merged PR [#667](https://github.com/ZacSweers/FieldSpottr/pull/667) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "CachingQueryStore fixes"
+
+**2026-11-29** — merged PR [#3234](https://github.com/ZacSweers/metro/pull/3234) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Report an error when a Set or Map key has both a whole binding and multibinding contributions"
+
+**2026-11-26** — created branch `z/inheritedImplicitClassKeyDuplicates` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
