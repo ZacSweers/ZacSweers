@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-11-29** — opened PR [#666](https://github.com/ZacSweers/FieldSpottr/pull/666) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add CachingQueryStore"
+
 **2026-11-28** — created branch `z/ideaQualifiedInjectClass` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-11-28** — merged PR [#30](https://github.com/ZacSweers/kempt/pull/30) to [ZacSweers/kempt](https://github.com/ZacSweers/kempt): "Big simplification pass"
@@ -19,8 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-11-26** — created branch `z/inheritedImplicitClassKey` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-11-26** — created branch `z/parentBindingOverridesIdea` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-11-26** — created branch `z/kotlinArgumentDiagnostics` on [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
