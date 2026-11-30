@@ -4,6 +4,12 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-11-29** — opened PR [#3242](https://github.com/ZacSweers/metro/pull/3242) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Stop printing <null> for defaulted annotation arguments in diagnostics"
+
+**2026-11-27** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-11-29** — opened PR [#49](https://github.com/bnorm/storyboard/pull/49) to [bnorm/storyboard](https://github.com/bnorm/storyboard): "Add titles and frame indices headers support to scenes/overview"
+
 **2026-11-27** — created branch `z/gradle993` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-11-27** — created branch `z/derivedBindingStars` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
@@ -13,12 +19,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-11-29** — opened PR [#3239](https://github.com/ZacSweers/metro/pull/3239) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Add a Gradle task that generates graph dependencies interfaces for graph extensions"
 
 **2026-11-27** — created branch `automation/update-availability-45965629428` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-11-29** — merged PR [#668](https://github.com/ZacSweers/FieldSpottr/pull/668) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-11-27** — created branch `z/overrideRepositoryContent` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-11-29** — merged PR [#668](https://github.com/ZacSweers/FieldSpottr/pull/668) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
