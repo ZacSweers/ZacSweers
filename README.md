@@ -4,25 +4,7 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-11-30** — commented on [#3244](https://github.com/ZacSweers/metro/issues/3244#issuecomment-7290924436) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-11-30** — closed issue [#3244](https://github.com/ZacSweers/metro/issues/3244) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Dagger interop: scope on @Provides in Dagger-compiled modules is ignored"
-
-**2026-11-29** — created branch `z/graphDependenciesTask` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-11-30** — merged PR [#31](https://github.com/ZacSweers/kempt/pull/31) to [ZacSweers/kempt](https://github.com/ZacSweers/kempt): "Bump starter versions: ktfmt 0.65.1"
-
-**2026-11-30** — merged PR [#31](https://github.com/ZacSweers/kempt/pull/31) to [ZacSweers/kempt](https://github.com/ZacSweers/kempt): "Bump starter versions: ktfmt 0.65.1"
-
-**2026-11-30** — merged PR [#31](https://github.com/ZacSweers/kempt/pull/31) to [ZacSweers/kempt](https://github.com/ZacSweers/kempt): "Bump starter versions: ktfmt 0.65.1"
-
-**2026-11-30** — merged PR [#31](https://github.com/ZacSweers/kempt/pull/31) to [ZacSweers/kempt](https://github.com/ZacSweers/kempt): "Bump starter versions: ktfmt 0.65.1"
-
-**2026-11-30** — merged PR [#669](https://github.com/ZacSweers/FieldSpottr/pull/669) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-11-29** — created branch `automation/update-availability-46242472029` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-11-30** — merged PR [#669](https://github.com/ZacSweers/FieldSpottr/pull/669) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-11-30** — Could not load GitHub activity. Please check back later.
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
