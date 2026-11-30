@@ -4,7 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-11-29** — Could not load GitHub activity. Please check back later.
+**2026-11-27** — created branch `z/ideaQualifiedClassLookup` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-11-30** — merged PR [#3243](https://github.com/ZacSweers/metro/pull/3243) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Stop printing <null> for defaulted annotation arguments in report headers, traces and notes"
+
+**2026-11-28** — created branch `automation/update-availability-46125644262` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
+**2026-11-27** — created branch `z/generatedCompilerTests` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-11-29** — merged PR [#3243](https://github.com/ZacSweers/metro/pull/3243) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Stop printing <null> for defaulted annotation arguments in report headers, traces and notes"
+
+**2026-11-29** — created branch `z/caching-query-store` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
+**2026-11-27** — created branch `z/intellijRepoOrder` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-11-27** — created branch `z/multibindingUniqueConflict` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-11-29** — merged PR [#3242](https://github.com/ZacSweers/metro/pull/3242) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Stop printing <null> for defaulted annotation arguments in diagnostics"
+
+**2026-11-29** — merged PR [#3242](https://github.com/ZacSweers/metro/pull/3242) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Stop printing <null> for defaulted annotation arguments in diagnostics"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
