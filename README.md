@@ -4,7 +4,9 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-11-29** — opened PR [#3242](https://github.com/ZacSweers/metro/pull/3242) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Stop printing <null> for defaulted annotation arguments in diagnostics"
+**2026-11-29** — merged PR [#3242](https://github.com/ZacSweers/metro/pull/3242) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Stop printing <null> for defaulted annotation arguments in diagnostics"
+
+**2026-11-29** — merged PR [#3242](https://github.com/ZacSweers/metro/pull/3242) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Stop printing <null> for defaulted annotation arguments in diagnostics"
 
 **2026-11-27** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
@@ -17,8 +19,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-11-29** — opened PR [#3240](https://github.com/ZacSweers/metro/pull/3240) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Add an IDE intention that converts a graph extension to a standalone graph"
 
 **2026-11-29** — opened PR [#3239](https://github.com/ZacSweers/metro/pull/3239) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Add a Gradle task that generates graph dependencies interfaces for graph extensions"
-
-**2026-11-27** — created branch `automation/update-availability-45965629428` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
