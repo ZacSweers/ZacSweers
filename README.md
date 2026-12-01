@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-01** — merged PR [#1979](https://github.com/slackhq/foundry/pull/1979) to [slackhq/foundry](https://github.com/slackhq/foundry): "Switch to FFM for macos thermals reading"
+
 **2026-12-01** — merged PR [#671](https://github.com/ZacSweers/FieldSpottr/pull/671) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-01** — merged PR [#671](https://github.com/ZacSweers/FieldSpottr/pull/671) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
@@ -13,8 +15,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-11-30** — merged PR [#670](https://github.com/ZacSweers/FieldSpottr/pull/670) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Throw CancellationException from await for cancelled callers of settled runner handles"
 
 **2026-11-30** — merged PR [#670](https://github.com/ZacSweers/FieldSpottr/pull/670) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Throw CancellationException from await for cancelled callers of settled runner handles"
-
-**2026-11-30** — commented on [#3244](https://github.com/ZacSweers/metro/issues/3244#issuecomment-7290924436) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
