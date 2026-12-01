@@ -21,8 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-11-29** — created branch `z/graphDependenciesTask` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-11-30** — merged PR [#31](https://github.com/ZacSweers/kempt/pull/31) to [ZacSweers/kempt](https://github.com/ZacSweers/kempt): "Bump starter versions: ktfmt 0.65.1"
-
-**2026-11-30** — merged PR [#31](https://github.com/ZacSweers/kempt/pull/31) to [ZacSweers/kempt](https://github.com/ZacSweers/kempt): "Bump starter versions: ktfmt 0.65.1"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
