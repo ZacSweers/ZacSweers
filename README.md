@@ -4,7 +4,9 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-11-30** — opened PR [#670](https://github.com/ZacSweers/FieldSpottr/pull/670) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Throw CancellationException from await for cancelled callers of settled runner handles"
+**2026-11-30** — merged PR [#670](https://github.com/ZacSweers/FieldSpottr/pull/670) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Throw CancellationException from await for cancelled callers of settled runner handles"
+
+**2026-11-30** — merged PR [#670](https://github.com/ZacSweers/FieldSpottr/pull/670) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Throw CancellationException from await for cancelled callers of settled runner handles"
 
 **2026-11-30** — commented on [#3244](https://github.com/ZacSweers/metro/issues/3244#issuecomment-7290924436) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-11-30** — merged PR [#31](https://github.com/ZacSweers/kempt/pull/31) to [ZacSweers/kempt](https://github.com/ZacSweers/kempt): "Bump starter versions: ktfmt 0.65.1"
 
 **2026-11-30** — merged PR [#669](https://github.com/ZacSweers/FieldSpottr/pull/669) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-11-29** — created branch `automation/update-availability-46242472029` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
