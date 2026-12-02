@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-01** — created branch `z/overviewZoom` on [ZacSweers/storyboard](https://github.com/ZacSweers/storyboard)
+
 **2026-12-01** — opened PR [#675](https://github.com/ZacSweers/FieldSpottr/pull/675) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add DataQuery.save for writes whose answer replaces the stored value"
 
 **2026-12-01** — merged PR [#3246](https://github.com/ZacSweers/metro/pull/3246) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Print provider parameters and context parameters on the right lines in diagnostics"
