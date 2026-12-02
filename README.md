@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-02** — merged PR [#2563](https://github.com/ZacSweers/CatchUp/pull/2563) to [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp): "Update to Kotlin 2.5.0"
+
 **2026-12-02** — merged PR [#3249](https://github.com/ZacSweers/metro/pull/3249) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Finalize kotlin 2.5.0 support"
 
 **2026-12-02** — opened PR [#2573](https://github.com/ZacSweers/CatchUp/pull/2573) to [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp): "Update Metro to 1.6.1"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-01** — merged PR [#3246](https://github.com/ZacSweers/metro/pull/3246) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Print provider parameters and context parameters on the right lines in diagnostics"
 
 **2026-12-01** — merged PR [#3246](https://github.com/ZacSweers/metro/pull/3246) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Print provider parameters and context parameters on the right lines in diagnostics"
-
-**2026-12-01** — opened PR [#50](https://github.com/bnorm/storyboard/pull/50) to [bnorm/storyboard](https://github.com/bnorm/storyboard): "Make overview zoomable"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
