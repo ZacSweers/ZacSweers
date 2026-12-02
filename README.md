@@ -4,6 +4,12 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-02** — merged PR [#3249](https://github.com/ZacSweers/metro/pull/3249) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Finalize kotlin 2.5.0 support"
+
+**2026-12-02** — opened PR [#2573](https://github.com/ZacSweers/CatchUp/pull/2573) to [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp): "Update Metro to 1.6.1"
+
+**2026-12-02** — opened PR [#3250](https://github.com/ZacSweers/metro/pull/3250) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update minimatch to 11.0.7 in Kotlin/JS builds"
+
 **2026-12-02** — merged PR [#496](https://github.com/ZacSweers/kotlin-compile-testing/pull/496) to [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing): "Update to Kotlin 2.5.0"
 
 **2026-12-02** — merged PR [#3249](https://github.com/ZacSweers/metro/pull/3249) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Finalize kotlin 2.5.0 support"
@@ -17,12 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-01** — merged PR [#3246](https://github.com/ZacSweers/metro/pull/3246) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Print provider parameters and context parameters on the right lines in diagnostics"
 
 **2026-12-01** — opened PR [#50](https://github.com/bnorm/storyboard/pull/50) to [bnorm/storyboard](https://github.com/bnorm/storyboard): "Make overview zoomable"
-
-**2026-12-01** — merged PR [#49](https://github.com/bnorm/storyboard/pull/49) to [bnorm/storyboard](https://github.com/bnorm/storyboard): "Add titles and frame indices headers support to scenes/overview"
-
-**2026-12-01** — opened PR [#674](https://github.com/ZacSweers/FieldSpottr/pull/674) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Keep data marked stale while a forced refresh replaces a fetch ahead of an invalidation"
-
-**2026-12-01** — merged PR [#1979](https://github.com/slackhq/foundry/pull/1979) to [slackhq/foundry](https://github.com/slackhq/foundry): "Switch to FFM for macos thermals reading"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
