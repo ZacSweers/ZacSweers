@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-02** — merged PR [#457](https://github.com/ZacSweers/redacted-compiler-plugin/pull/457) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Update to Kotlin 2.5.0"
+
 **2026-12-02** — created branch `z/updateMinimatch` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-02** — merged PR [#2563](https://github.com/ZacSweers/CatchUp/pull/2563) to [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp): "Update to Kotlin 2.5.0"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-01** — created branch `z/overviewZoom` on [ZacSweers/storyboard](https://github.com/ZacSweers/storyboard)
 
 **2026-12-01** — opened PR [#675](https://github.com/ZacSweers/FieldSpottr/pull/675) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add DataQuery.save for writes whose answer replaces the stored value"
-
-**2026-12-01** — merged PR [#3246](https://github.com/ZacSweers/metro/pull/3246) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Print provider parameters and context parameters on the right lines in diagnostics"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
