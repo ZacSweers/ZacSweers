@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-02** — opened PR [#3249](https://github.com/ZacSweers/metro/pull/3249) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Finalize kotlin 2.5.0 support"
+
 **2026-12-01** — created branch `z/overviewZoom` on [ZacSweers/storyboard](https://github.com/ZacSweers/storyboard)
 
 **2026-12-01** — opened PR [#675](https://github.com/ZacSweers/FieldSpottr/pull/675) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add DataQuery.save for writes whose answer replaces the stored value"
@@ -19,8 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-01** — opened PR [#674](https://github.com/ZacSweers/FieldSpottr/pull/674) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Keep data marked stale while a forced refresh replaces a fetch ahead of an invalidation"
 
 **2026-12-01** — merged PR [#1979](https://github.com/slackhq/foundry/pull/1979) to [slackhq/foundry](https://github.com/slackhq/foundry): "Switch to FFM for macos thermals reading"
-
-**2026-12-01** — merged PR [#671](https://github.com/ZacSweers/FieldSpottr/pull/671) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-01** — merged PR [#671](https://github.com/ZacSweers/FieldSpottr/pull/671) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 <!-- githubActivity ends -->
