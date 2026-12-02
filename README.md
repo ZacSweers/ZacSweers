@@ -4,6 +4,12 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-01** — merged PR [#3246](https://github.com/ZacSweers/metro/pull/3246) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Print provider parameters and context parameters on the right lines in diagnostics"
+
+**2026-12-01** — merged PR [#3246](https://github.com/ZacSweers/metro/pull/3246) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Print provider parameters and context parameters on the right lines in diagnostics"
+
+**2026-12-01** — opened PR [#50](https://github.com/bnorm/storyboard/pull/50) to [bnorm/storyboard](https://github.com/bnorm/storyboard): "Make overview zoomable"
+
 **2026-12-01** — merged PR [#49](https://github.com/bnorm/storyboard/pull/49) to [bnorm/storyboard](https://github.com/bnorm/storyboard): "Add titles and frame indices headers support to scenes/overview"
 
 **2026-12-01** — opened PR [#674](https://github.com/ZacSweers/FieldSpottr/pull/674) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Keep data marked stale while a forced refresh replaces a fetch ahead of an invalidation"
@@ -15,8 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-01** — merged PR [#671](https://github.com/ZacSweers/FieldSpottr/pull/671) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-11-28** — created branch `z/implicitFactoryFunctions` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-11-30** — merged PR [#670](https://github.com/ZacSweers/FieldSpottr/pull/670) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Throw CancellationException from await for cancelled callers of settled runner handles"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
