@@ -21,8 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-02** — merged PR [#3251](https://github.com/ZacSweers/metro/pull/3251) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Remove the Metalava warning filter"
 
 **2026-12-02** — merged PR [#2573](https://github.com/ZacSweers/CatchUp/pull/2573) to [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp): "Update Metro to 1.6.1"
-
-**2026-12-02** — merged PR [#977](https://github.com/ZacSweers/MoshiX/pull/977) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Update to Kotlin 2.5.0"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
