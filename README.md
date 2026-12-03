@@ -7,8 +7,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-03** — merged PR [#675](https://github.com/ZacSweers/FieldSpottr/pull/675) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add DataQuery.save for writes whose answer replaces the stored value"
 
 **2026-12-03** — merged PR [#674](https://github.com/ZacSweers/FieldSpottr/pull/674) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Keep data marked stale while a forced refresh replaces a fetch ahead of an invalidation"
-
-**2026-12-02** — created branch `z/kotlin250` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
