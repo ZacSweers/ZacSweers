@@ -4,25 +4,7 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-02** — merged PR [#3250](https://github.com/ZacSweers/metro/pull/3250) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update minimatch to 11.0.7 in Kotlin/JS builds"
-
-**2026-12-02** — merged PR [#3251](https://github.com/ZacSweers/metro/pull/3251) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Remove the Metalava warning filter"
-
-**2026-12-02** — merged PR [#3251](https://github.com/ZacSweers/metro/pull/3251) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Remove the Metalava warning filter"
-
-**2026-12-02** — merged PR [#2573](https://github.com/ZacSweers/CatchUp/pull/2573) to [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp): "Update Metro to 1.6.1"
-
-**2026-12-02** — merged PR [#977](https://github.com/ZacSweers/MoshiX/pull/977) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Update to Kotlin 2.5.0"
-
-**2026-12-02** — merged PR [#565](https://github.com/ZacSweers/FieldSpottr/pull/565) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update to Kotlin 2.5.0"
-
-**2026-12-02** — merged PR [#457](https://github.com/ZacSweers/redacted-compiler-plugin/pull/457) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Update to Kotlin 2.5.0"
-
-**2026-12-02** — created branch `z/updateMinimatch` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-02** — merged PR [#2563](https://github.com/ZacSweers/CatchUp/pull/2563) to [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp): "Update to Kotlin 2.5.0"
-
-**2026-12-02** — merged PR [#3249](https://github.com/ZacSweers/metro/pull/3249) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Finalize kotlin 2.5.0 support"
+**2026-12-03** — Could not load GitHub activity. Please check back later.
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
