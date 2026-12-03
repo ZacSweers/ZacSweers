@@ -4,7 +4,9 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-03** — opened PR [#680](https://github.com/ZacSweers/FieldSpottr/pull/680) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-12-03** — merged PR [#680](https://github.com/ZacSweers/FieldSpottr/pull/680) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-03** — merged PR [#680](https://github.com/ZacSweers/FieldSpottr/pull/680) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-01** — created branch `z/query-update` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-02** — merged PR [#565](https://github.com/ZacSweers/FieldSpottr/pull/565) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update to Kotlin 2.5.0"
 
 **2026-12-02** — merged PR [#457](https://github.com/ZacSweers/redacted-compiler-plugin/pull/457) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Update to Kotlin 2.5.0"
-
-**2026-12-02** — created branch `z/updateMinimatch` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
