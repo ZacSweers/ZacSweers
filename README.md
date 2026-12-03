@@ -13,14 +13,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-03** — merged PR [#680](https://github.com/ZacSweers/FieldSpottr/pull/680) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-01** — created branch `z/query-update` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-02** — merged PR [#3250](https://github.com/ZacSweers/metro/pull/3250) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update minimatch to 11.0.7 in Kotlin/JS builds"
-
-**2026-12-02** — merged PR [#3251](https://github.com/ZacSweers/metro/pull/3251) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Remove the Metalava warning filter"
-
-**2026-12-02** — merged PR [#3251](https://github.com/ZacSweers/metro/pull/3251) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Remove the Metalava warning filter"
-
-**2026-12-02** — merged PR [#2573](https://github.com/ZacSweers/CatchUp/pull/2573) to [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp): "Update Metro to 1.6.1"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
