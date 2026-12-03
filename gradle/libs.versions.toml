@@ -1,5 +1,5 @@
 [versions]
-compose = "1.12.2"
+compose = "1.13.0"
 compose-material3 = "1.13.0"
 jdk = "23"
 kotlin = "2.4.21"
