@@ -4,15 +4,11 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-03** — merged PR [#675](https://github.com/ZacSweers/FieldSpottr/pull/675) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add DataQuery.save for writes whose answer replaces the stored value"
+
+**2026-12-03** — merged PR [#674](https://github.com/ZacSweers/FieldSpottr/pull/674) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Keep data marked stale while a forced refresh replaces a fetch ahead of an invalidation"
+
 **2026-12-02** — created branch `z/kotlin250` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-03** — opened PR [#3253](https://github.com/ZacSweers/metro/pull/3253) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2026-12-03** — merged PR [#680](https://github.com/ZacSweers/FieldSpottr/pull/680) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-03** — merged PR [#680](https://github.com/ZacSweers/FieldSpottr/pull/680) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-01** — created branch `z/query-update` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
