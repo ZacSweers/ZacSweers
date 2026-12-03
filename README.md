@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-02** — created branch `z/kotlin250` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-03** — opened PR [#3253](https://github.com/ZacSweers/metro/pull/3253) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
+
 **2026-12-03** — merged PR [#680](https://github.com/ZacSweers/FieldSpottr/pull/680) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-03** — merged PR [#680](https://github.com/ZacSweers/FieldSpottr/pull/680) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-02** — merged PR [#2573](https://github.com/ZacSweers/CatchUp/pull/2573) to [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp): "Update Metro to 1.6.1"
 
 **2026-12-02** — merged PR [#977](https://github.com/ZacSweers/MoshiX/pull/977) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Update to Kotlin 2.5.0"
-
-**2026-12-02** — merged PR [#565](https://github.com/ZacSweers/FieldSpottr/pull/565) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update to Kotlin 2.5.0"
-
-**2026-12-02** — merged PR [#457](https://github.com/ZacSweers/redacted-compiler-plugin/pull/457) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Update to Kotlin 2.5.0"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
