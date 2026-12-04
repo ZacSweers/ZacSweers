@@ -7,22 +7,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-02** — created branch `z/metro161` on [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp)
 
 **2026-12-04** — merged PR [#3004](https://github.com/slackhq/circuit/pull/3004) to [slackhq/circuit](https://github.com/slackhq/circuit): "Add minSplitWidth to circuitx-adaptive pane navigation"
-
-**2026-12-04** — commented on [#3002](https://github.com/slackhq/circuit/pull/3002#issuecomment-7403373070) in [slackhq/circuit](https://github.com/slackhq/circuit)
-
-**2026-12-03** — closed PR [#3002](https://github.com/slackhq/circuit/pull/3002) to [slackhq/circuit](https://github.com/slackhq/circuit): "Update compose.runtime to v1.13.1"
-
-**2026-12-04** — commented on [#3001](https://github.com/slackhq/circuit/pull/3001#issuecomment-7403371782) in [slackhq/circuit](https://github.com/slackhq/circuit)
-
-**2026-12-03** — closed PR [#3001](https://github.com/slackhq/circuit/pull/3001) to [slackhq/circuit](https://github.com/slackhq/circuit): "Update androidx.compose to v1.13.1"
-
-**2026-12-04** — commented on [#2995](https://github.com/slackhq/circuit/pull/2995#issuecomment-7403368556) in [slackhq/circuit](https://github.com/slackhq/circuit)
-
-**2026-12-03** — closed PR [#2995](https://github.com/slackhq/circuit/pull/2995) to [slackhq/circuit](https://github.com/slackhq/circuit): "Update dependency org.jetbrains.compose.material3:material3 to v1.13.0"
-
-**2026-12-03** — closed PR [#2996](https://github.com/slackhq/circuit/pull/2996) to [slackhq/circuit](https://github.com/slackhq/circuit): "Update jb.compose to v1.13.0"
-
-**2026-12-04** — commented on [#2996](https://github.com/slackhq/circuit/pull/2996#issuecomment-7403367042) in [slackhq/circuit](https://github.com/slackhq/circuit)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
