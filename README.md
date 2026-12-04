@@ -4,7 +4,13 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-04** — merged PR [#3253](https://github.com/ZacSweers/metro/pull/3253) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
+**2026-12-04** — opened PR [#683](https://github.com/ZacSweers/FieldSpottr/pull/683) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Let a replaced forced fetch's handle follow the fetch that replaced it"
+
+**2026-12-04** — commented on [#1003](https://github.com/ZacSweers/MoshiX/issues/1003#issuecomment-7417189335) in [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
+
+**2026-12-04** — closed issue [#1003](https://github.com/ZacSweers/MoshiX/issues/1003) on [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "[moshi-ir] NoSuchMethodError: IrUtilsKt.hasDefaultValue with Kotlin 2.5.0"
+
+**2026-12-04** — opened PR [#51](https://github.com/bnorm/storyboard/pull/51) to [bnorm/storyboard](https://github.com/bnorm/storyboard): "Add animation spec overloads to MagicText"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
