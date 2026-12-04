@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-04** — opened PR [#1011](https://github.com/ZacSweers/MoshiX/pull/1011) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Fix inline value class parameters with defaults in IR and reflect adapters"
+
 **2026-12-04** — opened PR [#470](https://github.com/ZacSweers/redacted-compiler-plugin/pull/470) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Override remaining npm audit vulnerabilities in the JS test toolchain"
 
 **2026-12-04** — merged PR [#469](https://github.com/ZacSweers/redacted-compiler-plugin/pull/469) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Override vulnerable transitive npm dependencies in the JS test toolchain"
@@ -19,8 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-04** — created branch `z/releaseAutomation` on [slackhq/circuit](https://github.com/slackhq/circuit)
 
 **2026-12-04** — merged PR [#469](https://github.com/ZacSweers/redacted-compiler-plugin/pull/469) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Override vulnerable transitive npm dependencies in the JS test toolchain"
-
-**2026-12-04** — merged PR [#468](https://github.com/ZacSweers/redacted-compiler-plugin/pull/468) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Automate changelog entries and GitHub releases"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
