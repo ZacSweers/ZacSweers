@@ -21,8 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-04** — merged PR [#469](https://github.com/ZacSweers/redacted-compiler-plugin/pull/469) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Override vulnerable transitive npm dependencies in the JS test toolchain"
 
 **2026-12-04** — merged PR [#468](https://github.com/ZacSweers/redacted-compiler-plugin/pull/468) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Automate changelog entries and GitHub releases"
-
-**2026-12-04** — merged PR [#3008](https://github.com/slackhq/circuit/pull/3008) to [slackhq/circuit](https://github.com/slackhq/circuit): "Automate releases and prompt for baseline profiles"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
