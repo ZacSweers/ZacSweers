@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-02** — created branch `z/metro161` on [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp)
+
 **2026-12-04** — merged PR [#3004](https://github.com/slackhq/circuit/pull/3004) to [slackhq/circuit](https://github.com/slackhq/circuit): "Add minSplitWidth to circuitx-adaptive pane navigation"
 
 **2026-12-04** — commented on [#3002](https://github.com/slackhq/circuit/pull/3002#issuecomment-7403373070) in [slackhq/circuit](https://github.com/slackhq/circuit)
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-03** — closed PR [#2996](https://github.com/slackhq/circuit/pull/2996) to [slackhq/circuit](https://github.com/slackhq/circuit): "Update jb.compose to v1.13.0"
 
 **2026-12-04** — commented on [#2996](https://github.com/slackhq/circuit/pull/2996#issuecomment-7403367042) in [slackhq/circuit](https://github.com/slackhq/circuit)
-
-**2026-12-02** — created branch `z/removeMetalavaWarningFilter` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
