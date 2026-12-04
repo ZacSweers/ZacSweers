@@ -4,17 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-04** — opened issue [#1004](https://github.com/ZacSweers/MoshiX/issues/1004) on [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Support multi-property value classes"
+**2026-12-04** — opened PR [#3008](https://github.com/slackhq/circuit/pull/3008) to [slackhq/circuit](https://github.com/slackhq/circuit): "Automate releases and prompt for baseline profiles"
 
-**2026-12-04** — opened issue [#466](https://github.com/ZacSweers/redacted-compiler-plugin/issues/466) on [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Support updated value classes"
+**2026-12-04** — merged PR [#1010](https://github.com/ZacSweers/MoshiX/pull/1010) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Automate changelog entries and GitHub releases"
 
-**2026-12-04** — opened PR [#683](https://github.com/ZacSweers/FieldSpottr/pull/683) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Let a replaced forced fetch's handle follow the fetch that replaced it"
+**2026-12-04** — merged PR [#512](https://github.com/ZacSweers/kotlin-compile-testing/pull/512) to [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing): "Credit contributors in release notes"
 
-**2026-12-04** — commented on [#1003](https://github.com/ZacSweers/MoshiX/issues/1003#issuecomment-7417189335) in [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
+**2026-12-04** — merged PR [#512](https://github.com/ZacSweers/kotlin-compile-testing/pull/512) to [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing): "Credit contributors in release notes"
 
-**2026-12-04** — closed issue [#1003](https://github.com/ZacSweers/MoshiX/issues/1003) on [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "[moshi-ir] NoSuchMethodError: IrUtilsKt.hasDefaultValue with Kotlin 2.5.0"
+**2026-12-04** — commented on [#1008](https://github.com/ZacSweers/MoshiX/pull/1008#issuecomment-7419716260) in [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
 
-**2026-12-04** — opened PR [#51](https://github.com/bnorm/storyboard/pull/51) to [bnorm/storyboard](https://github.com/bnorm/storyboard): "Add animation spec overloads to MagicText"
+**2026-12-04** — merged PR [#511](https://github.com/ZacSweers/kotlin-compile-testing/pull/511) to [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing): "Automate changelog entries and GitHub releases"
+
+**2026-12-04** — opened PR [#468](https://github.com/ZacSweers/redacted-compiler-plugin/pull/468) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Automate changelog entries and GitHub releases"
+
+**2026-12-04** — merged PR [#1010](https://github.com/ZacSweers/MoshiX/pull/1010) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Automate changelog entries and GitHub releases"
+
+**2026-12-04** — merged PR [#511](https://github.com/ZacSweers/kotlin-compile-testing/pull/511) to [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing): "Automate changelog entries and GitHub releases"
+
+**2026-12-04** — closed issue [#466](https://github.com/ZacSweers/redacted-compiler-plugin/issues/466) on [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Support updated value classes"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
