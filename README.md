@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-04** — opened issue [#1004](https://github.com/ZacSweers/MoshiX/issues/1004) on [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Support multi-property value classes"
+
+**2026-12-04** — opened issue [#466](https://github.com/ZacSweers/redacted-compiler-plugin/issues/466) on [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Support updated value classes"
+
 **2026-12-04** — opened PR [#683](https://github.com/ZacSweers/FieldSpottr/pull/683) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Let a replaced forced fetch's handle follow the fetch that replaced it"
 
 **2026-12-04** — commented on [#1003](https://github.com/ZacSweers/MoshiX/issues/1003#issuecomment-7417189335) in [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
