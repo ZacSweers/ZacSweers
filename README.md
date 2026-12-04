@@ -4,15 +4,15 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-03** — opened PR [#682](https://github.com/ZacSweers/FieldSpottr/pull/682) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add event listeners and let a replaced forced fetch's handle follow its replacement"
+
+**2026-12-03** — closed PR [#672](https://github.com/ZacSweers/FieldSpottr/pull/672) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update compose.jb to v1.13.0 - abandoned"
+
 **2026-12-03** — merged PR [#681](https://github.com/ZacSweers/FieldSpottr/pull/681) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add FieldSpottr pane navigation"
 
 **2026-12-03** — merged PR [#681](https://github.com/ZacSweers/FieldSpottr/pull/681) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add FieldSpottr pane navigation"
 
 **2026-12-03** — opened PR [#3004](https://github.com/slackhq/circuit/pull/3004) to [slackhq/circuit](https://github.com/slackhq/circuit): "Add minSplitWidth to circuitx-adaptive pane navigation"
-
-**2026-12-03** — merged PR [#675](https://github.com/ZacSweers/FieldSpottr/pull/675) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add DataQuery.save for writes whose answer replaces the stored value"
-
-**2026-12-03** — merged PR [#674](https://github.com/ZacSweers/FieldSpottr/pull/674) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Keep data marked stale while a forced refresh replaces a fetch ahead of an invalidation"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
