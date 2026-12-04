@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-04** — opened PR [#470](https://github.com/ZacSweers/redacted-compiler-plugin/pull/470) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Override remaining npm audit vulnerabilities in the JS test toolchain"
+
+**2026-12-04** — merged PR [#469](https://github.com/ZacSweers/redacted-compiler-plugin/pull/469) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Override vulnerable transitive npm dependencies in the JS test toolchain"
+
 **2026-12-04** — created branch `z/magictext-overlap` on [ZacSweers/storyboard](https://github.com/ZacSweers/storyboard)
 
 **2026-12-04** — merged PR [#3008](https://github.com/slackhq/circuit/pull/3008) to [slackhq/circuit](https://github.com/slackhq/circuit): "Automate releases and prompt for baseline profiles"
@@ -14,15 +18,11 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 **2026-12-04** — created branch `z/releaseAutomation` on [slackhq/circuit](https://github.com/slackhq/circuit)
 
-**2026-12-04** — opened PR [#469](https://github.com/ZacSweers/redacted-compiler-plugin/pull/469) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Override vulnerable transitive npm dependencies in the JS test toolchain"
+**2026-12-04** — merged PR [#469](https://github.com/ZacSweers/redacted-compiler-plugin/pull/469) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Override vulnerable transitive npm dependencies in the JS test toolchain"
 
 **2026-12-04** — merged PR [#468](https://github.com/ZacSweers/redacted-compiler-plugin/pull/468) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Automate changelog entries and GitHub releases"
 
 **2026-12-04** — merged PR [#3008](https://github.com/slackhq/circuit/pull/3008) to [slackhq/circuit](https://github.com/slackhq/circuit): "Automate releases and prompt for baseline profiles"
-
-**2026-12-04** — merged PR [#1010](https://github.com/ZacSweers/MoshiX/pull/1010) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Automate changelog entries and GitHub releases"
-
-**2026-12-04** — merged PR [#512](https://github.com/ZacSweers/kotlin-compile-testing/pull/512) to [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing): "Credit contributors in release notes"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
