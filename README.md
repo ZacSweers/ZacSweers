@@ -5,8 +5,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 ## GitHub Activity
 <!-- githubActivity starts -->
 **2026-12-04** — merged PR [#3253](https://github.com/ZacSweers/metro/pull/3253) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2026-12-02** — created branch `z/metro161` on [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
