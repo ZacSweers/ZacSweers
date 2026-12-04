@@ -4,25 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-04** — opened PR [#3008](https://github.com/slackhq/circuit/pull/3008) to [slackhq/circuit](https://github.com/slackhq/circuit): "Automate releases and prompt for baseline profiles"
+**2026-12-04** — created branch `z/magictext-overlap` on [ZacSweers/storyboard](https://github.com/ZacSweers/storyboard)
+
+**2026-12-04** — merged PR [#3008](https://github.com/slackhq/circuit/pull/3008) to [slackhq/circuit](https://github.com/slackhq/circuit): "Automate releases and prompt for baseline profiles"
+
+**2026-12-04** — commented on [#3006](https://github.com/slackhq/circuit/pull/3006#issuecomment-7421811597) in [slackhq/circuit](https://github.com/slackhq/circuit)
+
+**2026-12-04** — closed PR [#3006](https://github.com/slackhq/circuit/pull/3006) to [slackhq/circuit](https://github.com/slackhq/circuit): "Update kotlin monorepo to v2.5.0"
+
+**2026-12-04** — created branch `z/releaseAutomation` on [slackhq/circuit](https://github.com/slackhq/circuit)
+
+**2026-12-04** — opened PR [#469](https://github.com/ZacSweers/redacted-compiler-plugin/pull/469) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Override vulnerable transitive npm dependencies in the JS test toolchain"
+
+**2026-12-04** — merged PR [#468](https://github.com/ZacSweers/redacted-compiler-plugin/pull/468) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Automate changelog entries and GitHub releases"
+
+**2026-12-04** — merged PR [#3008](https://github.com/slackhq/circuit/pull/3008) to [slackhq/circuit](https://github.com/slackhq/circuit): "Automate releases and prompt for baseline profiles"
 
 **2026-12-04** — merged PR [#1010](https://github.com/ZacSweers/MoshiX/pull/1010) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Automate changelog entries and GitHub releases"
 
 **2026-12-04** — merged PR [#512](https://github.com/ZacSweers/kotlin-compile-testing/pull/512) to [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing): "Credit contributors in release notes"
-
-**2026-12-04** — merged PR [#512](https://github.com/ZacSweers/kotlin-compile-testing/pull/512) to [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing): "Credit contributors in release notes"
-
-**2026-12-04** — commented on [#1008](https://github.com/ZacSweers/MoshiX/pull/1008#issuecomment-7419716260) in [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
-
-**2026-12-04** — merged PR [#511](https://github.com/ZacSweers/kotlin-compile-testing/pull/511) to [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing): "Automate changelog entries and GitHub releases"
-
-**2026-12-04** — opened PR [#468](https://github.com/ZacSweers/redacted-compiler-plugin/pull/468) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Automate changelog entries and GitHub releases"
-
-**2026-12-04** — merged PR [#1010](https://github.com/ZacSweers/MoshiX/pull/1010) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Automate changelog entries and GitHub releases"
-
-**2026-12-04** — merged PR [#511](https://github.com/ZacSweers/kotlin-compile-testing/pull/511) to [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing): "Automate changelog entries and GitHub releases"
-
-**2026-12-04** — closed issue [#466](https://github.com/ZacSweers/redacted-compiler-plugin/issues/466) on [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Support updated value classes"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
