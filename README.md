@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-05** — commented on [#2622](https://github.com/ZacSweers/CatchUp/pull/2622#issuecomment-7441120590) in [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp)
+
+**2026-12-05** — closed PR [#2622](https://github.com/ZacSweers/CatchUp/pull/2622) to [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp): "ci: archive release APK on CI builds"
+
 **2026-12-04** — created branch `z/follow-replacement` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
 **2026-12-03** — created branch `automation/update-availability-47067798150` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
