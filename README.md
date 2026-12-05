@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-04** — created branch `z/releaseScripts` on [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing)
+
+**2026-12-04** — created branch `z-/zealous-maxwell-c927c9` on [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
+
 **2026-12-04** — opened PR [#1011](https://github.com/ZacSweers/MoshiX/pull/1011) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Fix inline value class parameters with defaults in IR and reflect adapters"
 
 **2026-12-04** — opened PR [#470](https://github.com/ZacSweers/redacted-compiler-plugin/pull/470) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Override remaining npm audit vulnerabilities in the JS test toolchain"
@@ -13,14 +17,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-04** — created branch `z/magictext-overlap` on [ZacSweers/storyboard](https://github.com/ZacSweers/storyboard)
 
 **2026-12-04** — merged PR [#3008](https://github.com/slackhq/circuit/pull/3008) to [slackhq/circuit](https://github.com/slackhq/circuit): "Automate releases and prompt for baseline profiles"
-
-**2026-12-04** — commented on [#3006](https://github.com/slackhq/circuit/pull/3006#issuecomment-7421811597) in [slackhq/circuit](https://github.com/slackhq/circuit)
-
-**2026-12-04** — closed PR [#3006](https://github.com/slackhq/circuit/pull/3006) to [slackhq/circuit](https://github.com/slackhq/circuit): "Update kotlin monorepo to v2.5.0"
-
-**2026-12-04** — created branch `z/releaseAutomation` on [slackhq/circuit](https://github.com/slackhq/circuit)
-
-**2026-12-04** — merged PR [#469](https://github.com/ZacSweers/redacted-compiler-plugin/pull/469) to [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Override vulnerable transitive npm dependencies in the JS test toolchain"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
