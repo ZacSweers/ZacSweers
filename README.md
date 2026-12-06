@@ -17,10 +17,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-03** — created branch `automation/update-availability-47067798150` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
 **2026-12-04** — created branch `z/releaseScripts` on [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing)
-
-**2026-12-04** — created branch `z-/zealous-maxwell-c927c9` on [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
-
-**2026-12-04** — opened PR [#1011](https://github.com/ZacSweers/MoshiX/pull/1011) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Fix inline value class parameters with defaults in IR and reflect adapters"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
