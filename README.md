@@ -4,21 +4,7 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-06** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-06** — opened PR [#3254](https://github.com/ZacSweers/metro/pull/3254) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2026-12-03** — created branch `z/event-listeners` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-04** — created branch `z/multiPropValueClass` on [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin)
-
-**2026-12-04** — created branch `fix-more-js-audit-vulns` on [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin)
-
-**2026-12-04** — created branch `z/releaseContributors` on [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing)
-
-**2026-12-05** — commented on [#2622](https://github.com/ZacSweers/CatchUp/pull/2622#issuecomment-7441120590) in [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp)
-
-**2026-12-05** — closed PR [#2622](https://github.com/ZacSweers/CatchUp/pull/2622) to [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp): "ci: archive release APK on CI builds"
+**2026-12-06** — Could not load GitHub activity. Please check back later.
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
