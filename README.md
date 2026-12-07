@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-07** — created branch `z/docsImprovements` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-07** — merged PR [#3255](https://github.com/ZacSweers/metro/pull/3255) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Refresh Metro inlay hints and code vision when new binding data is published"
 
 **2026-12-07** — opened PR [#1013](https://github.com/ZacSweers/MoshiX/pull/1013) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Box and unbox value class properties based on each accessor's JVM type"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-04** — created branch `z/nested-inline-value-classes` on [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
 
 **2026-12-04** — created branch `z/fullValueClasses` on [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
-
-**2026-12-06** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
