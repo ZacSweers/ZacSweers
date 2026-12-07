@@ -4,7 +4,13 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-07** — opened PR [#3255](https://github.com/ZacSweers/metro/pull/3255) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Refresh Metro inlay hints and code vision when new binding data is published"
+**2026-12-07** — merged PR [#3255](https://github.com/ZacSweers/metro/pull/3255) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Refresh Metro inlay hints and code vision when new binding data is published"
+
+**2026-12-07** — opened PR [#1013](https://github.com/ZacSweers/MoshiX/pull/1013) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Box and unbox value class properties based on each accessor's JVM type"
+
+**2026-12-07** — opened PR [#3256](https://github.com/ZacSweers/metro/pull/3256) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Docs improvements"
+
+**2026-12-07** — merged PR [#3255](https://github.com/ZacSweers/metro/pull/3255) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Refresh Metro inlay hints and code vision when new binding data is published"
 
 **2026-12-07** — merged PR [#3254](https://github.com/ZacSweers/metro/pull/3254) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
 
@@ -17,12 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-04** — created branch `z/fullValueClasses` on [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
 
 **2026-12-06** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-06** — merged PR [#3254](https://github.com/ZacSweers/metro/pull/3254) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2026-12-03** — created branch `z/event-listeners` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-04** — created branch `z/multiPropValueClass` on [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
