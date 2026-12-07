@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-04** — created branch `z/nested-inline-value-classes` on [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
+
+**2026-12-04** — created branch `z/fullValueClasses` on [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
+
 **2026-12-06** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-06** — opened PR [#3254](https://github.com/ZacSweers/metro/pull/3254) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
