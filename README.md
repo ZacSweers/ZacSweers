@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-07** — created branch `z/value-class-body-properties` on [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
+
 **2026-12-08** — merged PR [#3256](https://github.com/ZacSweers/metro/pull/3256) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Doc fixes"
 
 **2026-12-08** — merged PR [#3258](https://github.com/ZacSweers/metro/pull/3258) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-08** — merged PR [#685](https://github.com/ZacSweers/FieldSpottr/pull/685) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Fix Compose runtime collision in the availability generator"
 
 **2026-12-08** — merged PR [#682](https://github.com/ZacSweers/FieldSpottr/pull/682) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add event listeners for runners, queries and outboxes"
-
-**2026-12-08** — merged PR [#683](https://github.com/ZacSweers/FieldSpottr/pull/683) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Let a replaced forced fetch's handle follow the fetch that replaced it"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
