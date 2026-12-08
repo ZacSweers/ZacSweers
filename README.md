@@ -4,25 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-08** — commented on [#1013](https://github.com/ZacSweers/MoshiX/pull/1013#issuecomment-7520771072) in [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
+
+**2026-12-07** — closed PR [#1013](https://github.com/ZacSweers/MoshiX/pull/1013) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Box and unbox value class properties based on each accessor's JVM type"
+
+**2026-12-08** — commented on [#3011](https://github.com/slackhq/circuit/pull/3011#issuecomment-7519851331) in [slackhq/circuit](https://github.com/slackhq/circuit)
+
+**2026-12-08** — merged PR [#685](https://github.com/ZacSweers/FieldSpottr/pull/685) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Fix Compose runtime collision in the availability generator"
+
 **2026-12-08** — merged PR [#682](https://github.com/ZacSweers/FieldSpottr/pull/682) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add event listeners for runners, queries and outboxes"
 
 **2026-12-08** — merged PR [#683](https://github.com/ZacSweers/FieldSpottr/pull/683) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Let a replaced forced fetch's handle follow the fetch that replaced it"
 
 **2026-12-08** — closed PR [#3011](https://github.com/slackhq/circuit/pull/3011) to [slackhq/circuit](https://github.com/slackhq/circuit): "Read-only job token in CI, Benchmarks and Renovate, no credentials left by the checkouts, actions.lock for what they run"
 
-**2026-12-08** — opened PR [#685](https://github.com/ZacSweers/FieldSpottr/pull/685) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Fix Compose runtime collision in the availability generator"
+**2026-12-08** — merged PR [#685](https://github.com/ZacSweers/FieldSpottr/pull/685) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Fix Compose runtime collision in the availability generator"
 
 **2026-12-08** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-08** — opened PR [#3258](https://github.com/ZacSweers/metro/pull/3258) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2026-12-07** — created branch `z/docsImprovements` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-07** — merged PR [#3255](https://github.com/ZacSweers/metro/pull/3255) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Refresh Metro inlay hints and code vision when new binding data is published"
-
-**2026-12-07** — opened PR [#1013](https://github.com/ZacSweers/MoshiX/pull/1013) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Box and unbox value class properties based on each accessor's JVM type"
-
-**2026-12-07** — opened PR [#3256](https://github.com/ZacSweers/metro/pull/3256) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Docs improvements"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
