@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-08** — merged PR [#3259](https://github.com/ZacSweers/metro/pull/3259) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Isolate the manual-idle graph browser test fixture"
+
+**2026-12-08** — merged PR [#3259](https://github.com/ZacSweers/metro/pull/3259) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Isolate the manual-idle graph browser test fixture"
+
 **2026-12-08** — commented on [#1013](https://github.com/ZacSweers/MoshiX/pull/1013#issuecomment-7520771072) in [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
 
 **2026-12-07** — closed PR [#1013](https://github.com/ZacSweers/MoshiX/pull/1013) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Box and unbox value class properties based on each accessor's JVM type"
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-08** — closed PR [#3011](https://github.com/slackhq/circuit/pull/3011) to [slackhq/circuit](https://github.com/slackhq/circuit): "Read-only job token in CI, Benchmarks and Renovate, no credentials left by the checkouts, actions.lock for what they run"
 
 **2026-12-08** — merged PR [#685](https://github.com/ZacSweers/FieldSpottr/pull/685) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Fix Compose runtime collision in the availability generator"
-
-**2026-12-08** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-08** — opened PR [#3258](https://github.com/ZacSweers/metro/pull/3258) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
