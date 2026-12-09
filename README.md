@@ -4,7 +4,9 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-09** — opened PR [#687](https://github.com/ZacSweers/FieldSpottr/pull/687) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-12-09** — merged PR [#687](https://github.com/ZacSweers/FieldSpottr/pull/687) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-09** — merged PR [#687](https://github.com/ZacSweers/FieldSpottr/pull/687) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-07** — created branch `z/value-class-body-properties` on [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
 
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-07** — closed PR [#1013](https://github.com/ZacSweers/MoshiX/pull/1013) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Box and unbox value class properties based on each accessor's JVM type"
 
 **2026-12-08** — commented on [#3011](https://github.com/slackhq/circuit/pull/3011#issuecomment-7519851331) in [slackhq/circuit](https://github.com/slackhq/circuit)
-
-**2026-12-08** — merged PR [#685](https://github.com/ZacSweers/FieldSpottr/pull/685) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Fix Compose runtime collision in the availability generator"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
