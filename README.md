@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-08** — created branch `z/manualIdleFixture` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-09** — opened PR [#3263](https://github.com/ZacSweers/metro/pull/3263) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update Metro to Kotlin 2.5.0"
 
 **2026-12-09** — merged PR [#3261](https://github.com/ZacSweers/metro/pull/3261) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
@@ -19,8 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-08** — merged PR [#3256](https://github.com/ZacSweers/metro/pull/3256) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Doc fixes"
 
 **2026-12-08** — merged PR [#3258](https://github.com/ZacSweers/metro/pull/3258) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2026-12-08** — merged PR [#3259](https://github.com/ZacSweers/metro/pull/3259) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Isolate the manual-idle graph browser test fixture"
 
 **2026-12-08** — merged PR [#3259](https://github.com/ZacSweers/metro/pull/3259) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Isolate the manual-idle graph browser test fixture"
 <!-- githubActivity ends -->
