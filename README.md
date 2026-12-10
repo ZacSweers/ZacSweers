@@ -4,7 +4,23 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-10** — Could not load GitHub activity. Please check back later.
+**2026-12-10** — merged PR [#689](https://github.com/ZacSweers/FieldSpottr/pull/689) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-10** — created branch `automation/update-availability-48505494501` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
+**2026-12-10** — merged PR [#689](https://github.com/ZacSweers/FieldSpottr/pull/689) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-08** — created branch `z/manualIdleFixture` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-09** — opened PR [#3263](https://github.com/ZacSweers/metro/pull/3263) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update Metro to Kotlin 2.5.0"
+
+**2026-12-09** — merged PR [#3261](https://github.com/ZacSweers/metro/pull/3261) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
+
+**2026-12-09** — merged PR [#3261](https://github.com/ZacSweers/metro/pull/3261) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
+
+**2026-12-09** — merged PR [#687](https://github.com/ZacSweers/FieldSpottr/pull/687) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-09** — merged PR [#687](https://github.com/ZacSweers/FieldSpottr/pull/687) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
