@@ -21,8 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-08** — merged PR [#3256](https://github.com/ZacSweers/metro/pull/3256) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Doc fixes"
 
 **2026-12-08** — merged PR [#3258](https://github.com/ZacSweers/metro/pull/3258) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2026-12-08** — merged PR [#3259](https://github.com/ZacSweers/metro/pull/3259) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Isolate the manual-idle graph browser test fixture"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
