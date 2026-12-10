@@ -18,11 +18,11 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 **2026-12-09** — merged PR [#3261](https://github.com/ZacSweers/metro/pull/3261) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
 
-**2026-12-09** — merged PR [#3261](https://github.com/ZacSweers/metro/pull/3261) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
+**2026-12-09** — opened PR [#3261](https://github.com/ZacSweers/metro/pull/3261) to [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-09** — merged PR [#687](https://github.com/ZacSweers/FieldSpottr/pull/687) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-12-09** — merged PR [#687](https://github.com/ZacSweers/FieldSpottr/pull/687) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
-**2026-12-09** — merged PR [#687](https://github.com/ZacSweers/FieldSpottr/pull/687) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-12-09** — opened PR [#687](https://github.com/ZacSweers/FieldSpottr/pull/687) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
