@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-11** — opened PR [#693](https://github.com/ZacSweers/FieldSpottr/pull/693) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
 **2026-12-09** — created branch `automation/update-availability-48261494383` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
 **2026-12-10** — merged PR [#689](https://github.com/ZacSweers/FieldSpottr/pull/689) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
@@ -19,8 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-09** — merged PR [#3261](https://github.com/ZacSweers/metro/pull/3261) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
 
 **2026-12-09** — merged PR [#3261](https://github.com/ZacSweers/metro/pull/3261) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2026-12-09** — merged PR [#687](https://github.com/ZacSweers/FieldSpottr/pull/687) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-09** — merged PR [#687](https://github.com/ZacSweers/FieldSpottr/pull/687) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 <!-- githubActivity ends -->
