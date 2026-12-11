@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-11** — commented on [#3260](https://github.com/ZacSweers/metro/issues/3260#issuecomment-7637085370) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-11** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-11** — merged PR [#3266](https://github.com/ZacSweers/metro/pull/3266) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-10** — created branch `automation/update-availability-48505494501` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
 **2026-12-10** — merged PR [#689](https://github.com/ZacSweers/FieldSpottr/pull/689) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-08** — created branch `z/manualIdleFixture` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
