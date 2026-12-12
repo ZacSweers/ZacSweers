@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-12** — opened PR [#3275](https://github.com/ZacSweers/metro/pull/3275) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Support Kotlin 2.5.20-dev-7612 and 2.5.20-dev-7971"
+
 **2026-12-12** — merged PR [#3269](https://github.com/ZacSweers/metro/pull/3269) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix factory provider defaults"
 
 **2026-12-12** — closed issue [#3265](https://github.com/ZacSweers/metro/issues/3265) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "`ClassCastException` when a `Provider<T>` / `Lazy<T>` constructor param uses a default value"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-12** — opened PR [#696](https://github.com/ZacSweers/FieldSpottr/pull/696) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Redesign data core and extract standalone KMP modules"
 
 **2026-12-12** — opened PR [#3270](https://github.com/ZacSweers/metro/pull/3270) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix IC issue with dynamic graphs"
-
-**2026-12-12** — merged PR [#695](https://github.com/ZacSweers/FieldSpottr/pull/695) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
