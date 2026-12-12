@@ -4,6 +4,12 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-12** — merged PR [#3269](https://github.com/ZacSweers/metro/pull/3269) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix factory provider defaults"
+
+**2026-12-12** — closed issue [#3265](https://github.com/ZacSweers/metro/issues/3265) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "`ClassCastException` when a `Provider<T>` / `Lazy<T>` constructor param uses a default value"
+
+**2026-12-11** — created branch `z/factoryProviderDefaults` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-12** — opened PR [#3274](https://github.com/ZacSweers/metro/pull/3274) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share graph companions with other Kotlin compiler plugins"
 
 **2026-12-12** — opened PR [#3273](https://github.com/ZacSweers/metro/pull/3273) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use Kotlin’s PluginTypeResolver for FIR declaration generation"
@@ -17,12 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-12** — opened PR [#3270](https://github.com/ZacSweers/metro/pull/3270) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix IC issue with dynamic graphs"
 
 **2026-12-12** — merged PR [#695](https://github.com/ZacSweers/FieldSpottr/pull/695) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-12** — merged PR [#695](https://github.com/ZacSweers/FieldSpottr/pull/695) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-11** — created branch `automation/update-availability-48745444810` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-11** — merged PR [#3268](https://github.com/ZacSweers/metro/pull/3268) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix `dagger.Lazy` usage in circuit injections"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
