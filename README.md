@@ -4,6 +4,14 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-08** — closed PR [#2992](https://github.com/slackhq/circuit/pull/2992) to [slackhq/circuit](https://github.com/slackhq/circuit): "Update kct to v0.16.0"
+
+**2026-12-11** — commented on [#2992](https://github.com/slackhq/circuit/pull/2992#issuecomment-7639744790) in [slackhq/circuit](https://github.com/slackhq/circuit)
+
+**2026-12-11** — labeled issue [#3267](https://github.com/ZacSweers/metro/issues/3267) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Adopt `needsCompanionObject()` API"
+
+**2026-12-11** — opened issue [#3267](https://github.com/ZacSweers/metro/issues/3267) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Adopt `needsCompanionObject()` API"
+
 **2026-12-11** — commented on [#3260](https://github.com/ZacSweers/metro/issues/3260#issuecomment-7637085370) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-11** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
@@ -15,14 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-11** — merged PR [#693](https://github.com/ZacSweers/FieldSpottr/pull/693) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-11** — merged PR [#693](https://github.com/ZacSweers/FieldSpottr/pull/693) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-09** — created branch `automation/update-availability-48261494383` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-10** — merged PR [#689](https://github.com/ZacSweers/FieldSpottr/pull/689) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-10** — created branch `automation/update-availability-48505494501` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-10** — merged PR [#689](https://github.com/ZacSweers/FieldSpottr/pull/689) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
