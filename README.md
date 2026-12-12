@@ -4,9 +4,13 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-11** — merged PR [#3268](https://github.com/ZacSweers/metro/pull/3268) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix `dagger.Lazy` usage in circuit injections"
+
+**2026-12-11** — closed issue [#3264](https://github.com/ZacSweers/metro/issues/3264) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Circuit codegen: `ClassCastException` in `$CircuitFactory.create()` for `dagger.Lazy` / `javax.inject.Provider` constructor params"
+
 **2026-12-11** — opened PR [#3269](https://github.com/ZacSweers/metro/pull/3269) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix factory provider defaults"
 
-**2026-12-11** — opened PR [#3268](https://github.com/ZacSweers/metro/pull/3268) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix `dagger.Lazy` usage in circuit injections"
+**2026-12-11** — merged PR [#3268](https://github.com/ZacSweers/metro/pull/3268) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix `dagger.Lazy` usage in circuit injections"
 
 **2026-12-11** — commented on [#3262](https://github.com/ZacSweers/metro/issues/3262#issuecomment-7641212184) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-11** — merged PR [#3263](https://github.com/ZacSweers/metro/pull/3263) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update Metro to Kotlin 2.5.0 + reorg runtime projects"
 
 **2026-12-08** — closed PR [#2992](https://github.com/slackhq/circuit/pull/2992) to [slackhq/circuit](https://github.com/slackhq/circuit): "Update kct to v0.16.0"
-
-**2026-12-11** — commented on [#2992](https://github.com/slackhq/circuit/pull/2992#issuecomment-7639744790) in [slackhq/circuit](https://github.com/slackhq/circuit)
-
-**2026-12-11** — labeled issue [#3267](https://github.com/ZacSweers/metro/issues/3267) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Adopt `needsCompanionObject()` API"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
