@@ -4,25 +4,7 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-12** — merged PR [#3281](https://github.com/ZacSweers/metro/pull/3281) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Install Node before graph-viewer's browser tests run"
-
-**2026-12-12** — merged PR [#3281](https://github.com/ZacSweers/metro/pull/3281) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Install Node before graph-viewer's browser tests run"
-
-**2026-12-12** — opened PR [#3279](https://github.com/ZacSweers/metro/pull/3279) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use the Google Maven Exclusive settings plugin"
-
-**2026-12-12** — opened PR [#3278](https://github.com/ZacSweers/metro/pull/3278) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Resolve dependencies from Maven Central last"
-
-**2026-12-12** — merged PR [#3271](https://github.com/ZacSweers/metro/pull/3271) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Filter Metro FIR lookups by declaration kind"
-
-**2026-12-11** — created branch `z/circuitInteropWrappers` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-12** — opened PR [#3277](https://github.com/ZacSweers/metro/pull/3277) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Chunk large multibinding builders"
-
-**2026-12-12** — opened PR [#3275](https://github.com/ZacSweers/metro/pull/3275) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Move the Kotlin 2.5.20 dev adapter to 8102"
-
-**2026-12-12** — merged PR [#3269](https://github.com/ZacSweers/metro/pull/3269) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix factory provider defaults"
-
-**2026-12-12** — closed issue [#3265](https://github.com/ZacSweers/metro/issues/3265) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "`ClassCastException` when a `Provider<T>` / `Lazy<T>` constructor param uses a default value"
+**2026-12-12** — Could not load GitHub activity. Please check back later.
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
