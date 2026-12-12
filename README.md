@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-12** — merged PR [#3271](https://github.com/ZacSweers/metro/pull/3271) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Filter Metro FIR lookups by declaration kind"
+
 **2026-12-11** — created branch `z/circuitInteropWrappers` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-12** — opened PR [#3277](https://github.com/ZacSweers/metro/pull/3277) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Chunk large multibinding builders"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-12** — opened PR [#3273](https://github.com/ZacSweers/metro/pull/3273) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use Kotlin’s PluginTypeResolver for FIR declaration generation"
 
 **2026-12-12** — opened PR [#3272](https://github.com/ZacSweers/metro/pull/3272) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2026-12-12** — opened PR [#3271](https://github.com/ZacSweers/metro/pull/3271) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Filter Metro FIR lookups by declaration kind"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
