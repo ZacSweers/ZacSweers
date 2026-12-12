@@ -4,7 +4,9 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-12** — opened PR [#3275](https://github.com/ZacSweers/metro/pull/3275) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Support Kotlin 2.5.20-dev-7612 and 2.5.20-dev-7971"
+**2026-12-12** — opened PR [#3277](https://github.com/ZacSweers/metro/pull/3277) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Chunk large multibinding builders"
+
+**2026-12-12** — opened PR [#3275](https://github.com/ZacSweers/metro/pull/3275) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Move the Kotlin 2.5.20 dev adapter to 8102"
 
 **2026-12-12** — merged PR [#3269](https://github.com/ZacSweers/metro/pull/3269) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix factory provider defaults"
 
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-12** — opened PR [#3271](https://github.com/ZacSweers/metro/pull/3271) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Filter Metro FIR lookups by declaration kind"
 
 **2026-12-12** — opened PR [#696](https://github.com/ZacSweers/FieldSpottr/pull/696) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Redesign data core and extract standalone KMP modules"
-
-**2026-12-12** — opened PR [#3270](https://github.com/ZacSweers/metro/pull/3270) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix IC issue with dynamic graphs"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
