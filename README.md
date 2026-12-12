@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-11** — created branch `automation/update-availability-48745444810` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
 **2026-12-11** — merged PR [#3268](https://github.com/ZacSweers/metro/pull/3268) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix `dagger.Lazy` usage in circuit injections"
 
 **2026-12-11** — closed issue [#3264](https://github.com/ZacSweers/metro/issues/3264) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Circuit codegen: `ClassCastException` in `$CircuitFactory.create()` for `dagger.Lazy` / `javax.inject.Provider` constructor params"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-11** — merged PR [#2916](https://github.com/slackhq/circuit/pull/2916) to [slackhq/circuit](https://github.com/slackhq/circuit): "Update to Kotlin 2.5.0"
 
 **2026-12-11** — merged PR [#3263](https://github.com/ZacSweers/metro/pull/3263) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update Metro to Kotlin 2.5.0 + reorg runtime projects"
-
-**2026-12-08** — closed PR [#2992](https://github.com/slackhq/circuit/pull/2992) to [slackhq/circuit](https://github.com/slackhq/circuit): "Update kct to v0.16.0"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
