@@ -4,25 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-11** — opened PR [#3269](https://github.com/ZacSweers/metro/pull/3269) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix factory provider defaults"
+
+**2026-12-11** — opened PR [#3268](https://github.com/ZacSweers/metro/pull/3268) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix `dagger.Lazy` usage in circuit injections"
+
+**2026-12-11** — commented on [#3262](https://github.com/ZacSweers/metro/issues/3262#issuecomment-7641212184) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-11** — closed issue [#3262](https://github.com/ZacSweers/metro/issues/3262) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "NSME with type parameter in annotation"
+
+**2026-12-11** — commented on [#3260](https://github.com/ZacSweers/metro/issues/3260#issuecomment-7641037486) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-11** — merged PR [#2916](https://github.com/slackhq/circuit/pull/2916) to [slackhq/circuit](https://github.com/slackhq/circuit): "Update to Kotlin 2.5.0"
+
+**2026-12-11** — merged PR [#3263](https://github.com/ZacSweers/metro/pull/3263) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update Metro to Kotlin 2.5.0 + reorg runtime projects"
+
 **2026-12-08** — closed PR [#2992](https://github.com/slackhq/circuit/pull/2992) to [slackhq/circuit](https://github.com/slackhq/circuit): "Update kct to v0.16.0"
 
 **2026-12-11** — commented on [#2992](https://github.com/slackhq/circuit/pull/2992#issuecomment-7639744790) in [slackhq/circuit](https://github.com/slackhq/circuit)
 
 **2026-12-11** — labeled issue [#3267](https://github.com/ZacSweers/metro/issues/3267) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Adopt `needsCompanionObject()` API"
-
-**2026-12-11** — opened issue [#3267](https://github.com/ZacSweers/metro/issues/3267) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Adopt `needsCompanionObject()` API"
-
-**2026-12-11** — commented on [#3260](https://github.com/ZacSweers/metro/issues/3260#issuecomment-7637085370) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-11** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-11** — merged PR [#3266](https://github.com/ZacSweers/metro/pull/3266) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2026-12-11** — merged PR [#3266](https://github.com/ZacSweers/metro/pull/3266) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2026-12-11** — merged PR [#693](https://github.com/ZacSweers/FieldSpottr/pull/693) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-11** — merged PR [#693](https://github.com/ZacSweers/FieldSpottr/pull/693) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
