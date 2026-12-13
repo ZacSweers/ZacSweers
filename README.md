@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-12** — created branch `z/sharedGraphCompanions` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-12** — merged PR [#3283](https://github.com/ZacSweers/metro/pull/3283) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix Dokka source links on Windows"
 
 **2026-12-12** — opened PR [#3284](https://github.com/ZacSweers/metro/pull/3284) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Add a `function-chunking-factor` compiler option for generated graphs"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-12** — labeled PR [#3275](https://github.com/ZacSweers/metro/pull/3275) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Move the Kotlin 2.5.20 dev adapter to 8102"
 
 **2026-12-12** — labeled PR [#3274](https://github.com/ZacSweers/metro/pull/3274) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share graph companions with other Kotlin compiler plugins"
-
-**2026-12-12** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
