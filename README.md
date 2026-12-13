@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-13** — opened PR [#697](https://github.com/ZacSweers/FieldSpottr/pull/697) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
 **2026-12-12** — created branch `z/sharedGraphCompanions` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-12** — merged PR [#3283](https://github.com/ZacSweers/metro/pull/3283) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix Dokka source links on Windows"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-12** — closed issue [#3252](https://github.com/ZacSweers/metro/issues/3252) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Changing a graph extension in main doesn't invalidate a test graph that uses it"
 
 **2026-12-12** — labeled PR [#3275](https://github.com/ZacSweers/metro/pull/3275) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Move the Kotlin 2.5.20 dev adapter to 8102"
-
-**2026-12-12** — labeled PR [#3274](https://github.com/ZacSweers/metro/pull/3274) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share graph companions with other Kotlin compiler plugins"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
