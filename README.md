@@ -4,6 +4,12 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-12** — merged PR [#3272](https://github.com/ZacSweers/metro/pull/3272) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
+
+**2026-12-12** — merged PR [#3270](https://github.com/ZacSweers/metro/pull/3270) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix IC issue with dynamic graphs"
+
+**2026-12-12** — closed issue [#3252](https://github.com/ZacSweers/metro/issues/3252) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Changing a graph extension in main doesn't invalidate a test graph that uses it"
+
 **2026-12-12** — labeled PR [#3275](https://github.com/ZacSweers/metro/pull/3275) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Move the Kotlin 2.5.20 dev adapter to 8102"
 
 **2026-12-12** — labeled PR [#3274](https://github.com/ZacSweers/metro/pull/3274) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share graph companions with other Kotlin compiler plugins"
@@ -17,12 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-12** — merged PR [#3277](https://github.com/ZacSweers/metro/pull/3277) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Chunk large multibinding builders"
 
 **2026-12-12** — closed issue [#3260](https://github.com/ZacSweers/metro/issues/3260) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Chunk multibinding provisioning functions"
-
-**2026-12-12** — closed PR [#3279](https://github.com/ZacSweers/metro/pull/3279) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use the Google Maven Exclusive settings plugin"
-
-**2026-12-12** — merged PR [#3282](https://github.com/ZacSweers/metro/pull/3282) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Download IDE test artifacts outside the parallel step group"
-
-**2026-12-12** — merged PR [#3282](https://github.com/ZacSweers/metro/pull/3282) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Download IDE test artifacts outside the parallel step group"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
