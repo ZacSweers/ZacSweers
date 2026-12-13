@@ -4,7 +4,9 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-13** — opened PR [#697](https://github.com/ZacSweers/FieldSpottr/pull/697) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-12-13** — merged PR [#697](https://github.com/ZacSweers/FieldSpottr/pull/697) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-13** — merged PR [#697](https://github.com/ZacSweers/FieldSpottr/pull/697) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-12** — created branch `z/sharedGraphCompanions` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
@@ -15,14 +17,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-12** — merged PR [#3283](https://github.com/ZacSweers/metro/pull/3283) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix Dokka source links on Windows"
 
 **2026-12-12** — created branch `z/kotlin2520DevCompat` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-12** — merged PR [#3272](https://github.com/ZacSweers/metro/pull/3272) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2026-12-12** — merged PR [#3270](https://github.com/ZacSweers/metro/pull/3270) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix IC issue with dynamic graphs"
-
-**2026-12-12** — closed issue [#3252](https://github.com/ZacSweers/metro/issues/3252) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Changing a graph extension in main doesn't invalidate a test graph that uses it"
-
-**2026-12-12** — labeled PR [#3275](https://github.com/ZacSweers/metro/pull/3275) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Move the Kotlin 2.5.20 dev adapter to 8102"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
