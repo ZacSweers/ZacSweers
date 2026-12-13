@@ -7,8 +7,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-12** — created branch `z/pluginTypeResolver` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-12** — created branch `z/chunkMultis` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-12** — created branch `z/sequentialArtifactDownloads` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
