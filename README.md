@@ -4,6 +4,12 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-12** — opened PR [#3284](https://github.com/ZacSweers/metro/pull/3284) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Add a `function-chunking-factor` compiler option for generated graphs"
+
+**2026-12-12** — opened PR [#3283](https://github.com/ZacSweers/metro/pull/3283) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix Dokka source links on Windows"
+
+**2026-12-12** — created branch `z/kotlin2520DevCompat` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-12** — merged PR [#3272](https://github.com/ZacSweers/metro/pull/3272) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
 
 **2026-12-12** — merged PR [#3270](https://github.com/ZacSweers/metro/pull/3270) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix IC issue with dynamic graphs"
@@ -17,12 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-12** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-12** — created branch `z/graphExtensionClasspathLookup` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-12** — merged PR [#3273](https://github.com/ZacSweers/metro/pull/3273) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use Kotlin’s PluginTypeResolver for FIR declaration generation"
-
-**2026-12-12** — merged PR [#3277](https://github.com/ZacSweers/metro/pull/3277) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Chunk large multibinding builders"
-
-**2026-12-12** — closed issue [#3260](https://github.com/ZacSweers/metro/issues/3260) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Chunk multibinding provisioning functions"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
