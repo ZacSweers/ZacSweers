@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-13** — merged PR [#3284](https://github.com/ZacSweers/metro/pull/3284) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Add a `function-chunking-factor` compiler option for generated graphs"
+
 **2026-12-13** — merged PR [#696](https://github.com/ZacSweers/FieldSpottr/pull/696) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Redesign data core and extract standalone KMP modules"
 
 **2026-12-13** — commented on [#3260](https://github.com/ZacSweers/metro/issues/3260#issuecomment-7679705946) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
