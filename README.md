@@ -4,7 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-12** — Could not load GitHub activity. Please check back later.
+**2026-12-12** — labeled PR [#3275](https://github.com/ZacSweers/metro/pull/3275) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Move the Kotlin 2.5.20 dev adapter to 8102"
+
+**2026-12-12** — labeled PR [#3274](https://github.com/ZacSweers/metro/pull/3274) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share graph companions with other Kotlin compiler plugins"
+
+**2026-12-12** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-12** — created branch `z/graphExtensionClasspathLookup` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-12** — merged PR [#3273](https://github.com/ZacSweers/metro/pull/3273) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use Kotlin’s PluginTypeResolver for FIR declaration generation"
+
+**2026-12-12** — merged PR [#3277](https://github.com/ZacSweers/metro/pull/3277) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Chunk large multibinding builders"
+
+**2026-12-12** — closed issue [#3260](https://github.com/ZacSweers/metro/issues/3260) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Chunk multibinding provisioning functions"
+
+**2026-12-12** — closed PR [#3279](https://github.com/ZacSweers/metro/pull/3279) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use the Google Maven Exclusive settings plugin"
+
+**2026-12-12** — merged PR [#3282](https://github.com/ZacSweers/metro/pull/3282) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Download IDE test artifacts outside the parallel step group"
+
+**2026-12-12** — merged PR [#3282](https://github.com/ZacSweers/metro/pull/3282) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Download IDE test artifacts outside the parallel step group"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
