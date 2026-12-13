@@ -4,9 +4,11 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-12** — created branch `z/pluginTypeResolver` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-13** — merged PR [#696](https://github.com/ZacSweers/FieldSpottr/pull/696) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Redesign data core and extract standalone KMP modules"
 
-**2026-12-12** — created branch `z/chunkMultis` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-13** — commented on [#3260](https://github.com/ZacSweers/metro/issues/3260#issuecomment-7679705946) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-12** — created branch `z/pluginTypeResolver` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
