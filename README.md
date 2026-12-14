@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-14** — created branch `z/compilerCompatAccess` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-14** — created branch `z/bbpExpiredSchedule` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
 **2026-12-14** — commented on [#3287](https://github.com/ZacSweers/metro/pull/3287#issuecomment-7701515767) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-14** — commented on [#3289](https://github.com/ZacSweers/metro/pull/3289#issuecomment-7700108247) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-14** — opened PR [#3291](https://github.com/ZacSweers/metro/pull/3291) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Make FIR caches session-safe and batch graph analysis across roots"
 
 **2026-12-14** — merged PR [#3290](https://github.com/ZacSweers/metro/pull/3290) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2026-12-14** — opened PR [#699](https://github.com/ZacSweers/FieldSpottr/pull/699) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Handle expired Pier 5 schedules when the official image is unchanged"
-
-**2026-12-14** — reopened issue [#1645](https://github.com/ZacSweers/metro/issues/1645) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Kotlin dev builds tracker"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
