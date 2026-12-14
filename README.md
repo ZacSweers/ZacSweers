@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-14** — commented on [#3289](https://github.com/ZacSweers/metro/pull/3289#issuecomment-7700108247) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-14** — commented on [#3289](https://github.com/ZacSweers/metro/pull/3289#issuecomment-7701528165) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-14** — opened PR [#700](https://github.com/ZacSweers/FieldSpottr/pull/700) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Fix an immediate resend after a failed backoff write, a flag-only refresh left Fetching and the keyed stateAutoFetch KDoc"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-14** — reopened issue [#1645](https://github.com/ZacSweers/metro/issues/1645) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Kotlin dev builds tracker"
 
 **2026-12-14** — commented on [#2977](https://github.com/ZacSweers/metro/issues/2977#issuecomment-7702154656) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-14** — closed issue [#2977](https://github.com/ZacSweers/metro/issues/2977) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Support PredicateFilters"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
