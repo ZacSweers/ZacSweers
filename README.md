@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-14** — opened PR [#698](https://github.com/ZacSweers/FieldSpottr/pull/698) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
 **2026-12-13** — created branch `automation/update-availability-49087304405` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
 **2026-12-13** — opened PR [#3286](https://github.com/ZacSweers/metro/pull/3286) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Neon bug bash"
