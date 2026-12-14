@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-14** — commented on [#3287](https://github.com/ZacSweers/metro/pull/3287#issuecomment-7700132566) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-14** — opened PR [#3290](https://github.com/ZacSweers/metro/pull/3290) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
 
 **2026-12-14** — merged PR [#698](https://github.com/ZacSweers/FieldSpottr/pull/698) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
@@ -15,8 +17,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-13** — opened PR [#3286](https://github.com/ZacSweers/metro/pull/3286) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Neon bug bash"
 
 **2026-12-12** — created branch `z/windowsDokkaLinks` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-13** — merged PR [#3284](https://github.com/ZacSweers/metro/pull/3284) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Add a `function-chunking-factor` compiler option for generated graphs"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
