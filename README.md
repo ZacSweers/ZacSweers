@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-14** — created branch `z/sharedGraphEngine` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-14** — created branch `z/data-core-fixes` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
 **2026-12-14** — created branch `z/firConcurrency` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
