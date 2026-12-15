@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-14** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-15** — merged PR [#702](https://github.com/ZacSweers/FieldSpottr/pull/702) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-15** — merged PR [#702](https://github.com/ZacSweers/FieldSpottr/pull/702) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
@@ -13,8 +15,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-14** — commented on [#3287](https://github.com/ZacSweers/metro/pull/3287#issuecomment-7715542415) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-14** — reopened PR [#3289](https://github.com/ZacSweers/metro/pull/3289) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Failing tests: Java map parameters of Dagger factories"
-
-**2026-12-13** — created branch `z/compilerBugFixes` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
