@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-16** — created branch `automation/update-availability-49753306774` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
 **2026-12-16** — merged PR [#3296](https://github.com/ZacSweers/metro/pull/3296) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
 
 **2026-12-16** — merged PR [#3296](https://github.com/ZacSweers/metro/pull/3296) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-15** — commented on [#3295](https://github.com/ZacSweers/metro/pull/3295#issuecomment-7738868907) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-14** — created branch `automation/update-availability-49245138772` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-14** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
