@@ -4,7 +4,9 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-16** — opened PR [#704](https://github.com/ZacSweers/FieldSpottr/pull/704) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-12-16** — merged PR [#704](https://github.com/ZacSweers/FieldSpottr/pull/704) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-16** — merged PR [#704](https://github.com/ZacSweers/FieldSpottr/pull/704) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-14** — created branch `z/sharedGraphEngine` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
