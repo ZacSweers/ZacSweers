@@ -4,21 +4,7 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-14** — created branch `z/sharedGraphEngine` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-14** — created branch `z/data-core-fixes` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-14** — created branch `z/firConcurrency` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-15** — commented on [#3295](https://github.com/ZacSweers/metro/pull/3295#issuecomment-7738868907) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-14** — created branch `automation/update-availability-49245138772` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-14** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-15** — merged PR [#702](https://github.com/ZacSweers/FieldSpottr/pull/702) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-15** — merged PR [#702](https://github.com/ZacSweers/FieldSpottr/pull/702) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-12-15** — Could not load GitHub activity. Please check back later.
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
