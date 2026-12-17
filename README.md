@@ -4,25 +4,7 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-17** — opened PR [#3300](https://github.com/ZacSweers/metro/pull/3300) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Try deflaking test"
-
-**2026-12-17** — closed issue [#3294](https://github.com/ZacSweers/metro/issues/3294) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Can't satisfy Dagger/Java multibinding MutableMap<K, Provider<V>>"
-
-**2026-12-17** — commented on [#3295](https://github.com/ZacSweers/metro/pull/3295#issuecomment-7811004649) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-17** — closed issue [#3288](https://github.com/ZacSweers/metro/issues/3288) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "`class Thing : IThing, javax.inject.Provider<Thing>` is broken in v1.6.1"
-
-**2026-12-17** — commented on [#3289](https://github.com/ZacSweers/metro/pull/3289#issuecomment-7810897559) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-17** — commented on [#3298](https://github.com/ZacSweers/metro/issues/3298#issuecomment-7811237702) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-17** — closed issue [#3297](https://github.com/ZacSweers/metro/issues/3297) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "New compile error for graph extension silently using the parent `MetroViewModelFactory`"
-
-**2026-12-17** — commented on [#3297](https://github.com/ZacSweers/metro/issues/3297#issuecomment-7811210895) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-17** — labeled issue [#3298](https://github.com/ZacSweers/metro/issues/3298) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Mention when the type is bound in a graph extension scope"
-
-**2026-12-17** — commented on [#3298](https://github.com/ZacSweers/metro/issues/3298#issuecomment-7809649091) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-17** — Could not load GitHub activity. Please check back later.
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
