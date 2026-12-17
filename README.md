@@ -4,7 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-17** — Could not load GitHub activity. Please check back later.
+**2026-12-17** — merged PR [#707](https://github.com/ZacSweers/FieldSpottr/pull/707) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-17** — merged PR [#707](https://github.com/ZacSweers/FieldSpottr/pull/707) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-17** — commented on [#474](https://github.com/ZacSweers/redacted-compiler-plugin/issues/474#issuecomment-7797774979) in [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin)
+
+**2026-12-17** — closed issue [#474](https://github.com/ZacSweers/redacted-compiler-plugin/issues/474) on [ZacSweers/redacted-compiler-plugin](https://github.com/ZacSweers/redacted-compiler-plugin): "Support partial redaction / masking for properties (e.g. prefix/suffix or pattern)"
+
+**2026-12-16** — created branch `z/query-group` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
+**2026-12-16** — opened PR [#706](https://github.com/ZacSweers/FieldSpottr/pull/706) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add query groups"
+
+**2026-12-16** — merged PR [#50](https://github.com/bnorm/storyboard/pull/50) to [bnorm/storyboard](https://github.com/bnorm/storyboard): "Make overview zoomable"
+
+**2026-12-16** — merged PR [#51](https://github.com/bnorm/storyboard/pull/51) to [bnorm/storyboard](https://github.com/bnorm/storyboard): "Add animation spec overloads to MagicText"
+
+**2026-12-16** — created branch `automation/update-availability-49753306774` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
+**2026-12-16** — merged PR [#3296](https://github.com/ZacSweers/metro/pull/3296) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
