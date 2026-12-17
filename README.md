@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-17** — created branch `automation/update-availability-50009716451` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
 **2026-12-17** — merged PR [#707](https://github.com/ZacSweers/FieldSpottr/pull/707) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-17** — merged PR [#707](https://github.com/ZacSweers/FieldSpottr/pull/707) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-16** — merged PR [#51](https://github.com/bnorm/storyboard/pull/51) to [bnorm/storyboard](https://github.com/bnorm/storyboard): "Add animation spec overloads to MagicText"
 
 **2026-12-16** — created branch `automation/update-availability-49753306774` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-16** — merged PR [#3296](https://github.com/ZacSweers/metro/pull/3296) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
