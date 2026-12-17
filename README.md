@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-16** — created branch `z/query-group` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
+**2026-12-16** — opened PR [#706](https://github.com/ZacSweers/FieldSpottr/pull/706) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add query groups"
+
 **2026-12-16** — merged PR [#50](https://github.com/bnorm/storyboard/pull/50) to [bnorm/storyboard](https://github.com/bnorm/storyboard): "Make overview zoomable"
 
 **2026-12-16** — merged PR [#51](https://github.com/bnorm/storyboard/pull/51) to [bnorm/storyboard](https://github.com/bnorm/storyboard): "Add animation spec overloads to MagicText"
