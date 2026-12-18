@@ -4,7 +4,9 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-18** — opened PR [#711](https://github.com/ZacSweers/FieldSpottr/pull/711) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-12-18** — merged PR [#711](https://github.com/ZacSweers/FieldSpottr/pull/711) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-18** — merged PR [#711](https://github.com/ZacSweers/FieldSpottr/pull/711) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-18** — merged PR [#3300](https://github.com/ZacSweers/metro/pull/3300) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Try deflaking test"
 
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-17** — merged PR [#3305](https://github.com/ZacSweers/metro/pull/3305) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update AGP to 9.2.1"
 
 **2026-12-17** — merged PR [#3304](https://github.com/ZacSweers/metro/pull/3304) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update to Gradle 9.9.4"
-
-**2026-12-17** — merged PR [#3303](https://github.com/ZacSweers/metro/pull/3303) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Indicate when an extension has a matching binding"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
