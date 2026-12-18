@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-17** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-17** — created branch `z/after-save` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
 **2026-12-18** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-18** — merged PR [#3300](https://github.com/ZacSweers/metro/pull/3300) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Try deflaking test"
 
 **2026-12-18** — merged PR [#3304](https://github.com/ZacSweers/metro/pull/3304) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update to Gradle 9.9.4"
-
-**2026-12-18** — merged PR [#3305](https://github.com/ZacSweers/metro/pull/3305) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update AGP to 9.2.1"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
