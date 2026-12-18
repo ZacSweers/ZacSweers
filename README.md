@@ -4,7 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-18** — Could not load GitHub activity. Please check back later.
+**2026-12-18** — merged PR [#3307](https://github.com/ZacSweers/metro/pull/3307) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
+
+**2026-12-18** — merged PR [#3307](https://github.com/ZacSweers/metro/pull/3307) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
+
+**2026-12-18** — merged PR [#711](https://github.com/ZacSweers/FieldSpottr/pull/711) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-18** — merged PR [#711](https://github.com/ZacSweers/FieldSpottr/pull/711) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-18** — merged PR [#3300](https://github.com/ZacSweers/metro/pull/3300) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Try deflaking test"
+
+**2026-12-18** — merged PR [#3304](https://github.com/ZacSweers/metro/pull/3304) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update to Gradle 9.9.4"
+
+**2026-12-18** — merged PR [#3305](https://github.com/ZacSweers/metro/pull/3305) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update AGP to 9.2.1"
+
+**2026-12-17** — merged PR [#3306](https://github.com/ZacSweers/metro/pull/3306) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Suppress some target deprecations"
+
+**2026-12-17** — opened PR [#709](https://github.com/ZacSweers/FieldSpottr/pull/709) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add an afterSave callback to DataQuery.save"
+
+**2026-12-17** — merged PR [#3306](https://github.com/ZacSweers/metro/pull/3306) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Suppress some target deprecations"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
