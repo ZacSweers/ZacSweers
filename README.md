@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-19** — opened PR [#716](https://github.com/ZacSweers/FieldSpottr/pull/716) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
 **2026-12-17** — created branch `z/suppressions` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-18** — merged PR [#712](https://github.com/ZacSweers/FieldSpottr/pull/712) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Turn on the unused return value checker in full mode"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-17** — created branch `z/after-save` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
 **2026-12-18** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-17** — created branch `z/sourceInvalidationTimeout` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
