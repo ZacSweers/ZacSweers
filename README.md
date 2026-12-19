@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-17** — created branch `z/gradle994` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-18** — created branch `automation/update-availability-50256316018` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
 **2026-12-19** — commented on [#1020](https://github.com/ZacSweers/MoshiX/issues/1020#issuecomment-7868983017) in [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-17** — created branch `z/suppressions` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-18** — merged PR [#712](https://github.com/ZacSweers/FieldSpottr/pull/712) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Turn on the unused return value checker in full mode"
-
-**2026-12-18** — merged PR [#709](https://github.com/ZacSweers/FieldSpottr/pull/709) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add an afterSave callback to DataQuery.save"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
