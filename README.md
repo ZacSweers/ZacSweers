@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-19** — merged PR [#3309](https://github.com/ZacSweers/metro/pull/3309) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
+
+**2026-12-19** — merged PR [#3309](https://github.com/ZacSweers/metro/pull/3309) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
+
 **2026-12-17** — created branch `z/extensionBindingHint` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-19** — merged PR [#716](https://github.com/ZacSweers/FieldSpottr/pull/716) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-18** — merged PR [#706](https://github.com/ZacSweers/FieldSpottr/pull/706) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add query groups"
 
 **2026-12-18** — merged PR [#700](https://github.com/ZacSweers/FieldSpottr/pull/700) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Followup fixes"
-
-**2026-12-18** — merged PR [#712](https://github.com/ZacSweers/FieldSpottr/pull/712) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Turn on the unused return value checker in full mode"
-
-**2026-12-17** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
