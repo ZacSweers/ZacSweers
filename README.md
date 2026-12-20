@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-20** — opened PR [#717](https://github.com/ZacSweers/FieldSpottr/pull/717) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
 **2026-12-19** — commented on [#1020](https://github.com/ZacSweers/MoshiX/issues/1020#issuecomment-7878610293) in [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
 
 **2026-12-19** — closed issue [#1020](https://github.com/ZacSweers/MoshiX/issues/1020) on [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Bundle consumer R8 rules to preserve immutable collection generic signatures"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-19** — merged PR [#3309](https://github.com/ZacSweers/metro/pull/3309) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
 
 **2026-12-17** — created branch `z/extensionBindingHint` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-19** — merged PR [#716](https://github.com/ZacSweers/FieldSpottr/pull/716) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
