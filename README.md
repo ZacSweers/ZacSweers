@@ -4,6 +4,12 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-20** — reopened issue [#3308](https://github.com/ZacSweers/metro/issues/3308) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Scoped binding loses its `DoubleCheck` when it's only reached through a `@Provides` `Map<K, () -> V>` (regression in 1.5.0)"
+
+**2026-12-20** — commented on [#3308](https://github.com/ZacSweers/metro/issues/3308#issuecomment-7893528458) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-20** — opened PR [#121](https://github.com/inteliwear/sidepulse/pull/121) to [inteliwear/sidepulse](https://github.com/inteliwear/sidepulse): "Add setting for auto-update behavior"
+
 **2026-12-20** — merged PR [#717](https://github.com/ZacSweers/FieldSpottr/pull/717) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-20** — merged PR [#717](https://github.com/ZacSweers/FieldSpottr/pull/717) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
@@ -17,12 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-17** — created branch `z/gradle994` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-18** — created branch `automation/update-availability-50256316018` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-19** — commented on [#1020](https://github.com/ZacSweers/MoshiX/issues/1020#issuecomment-7868983017) in [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
-
-**2026-12-19** — merged PR [#3309](https://github.com/ZacSweers/metro/pull/3309) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2026-12-19** — merged PR [#3309](https://github.com/ZacSweers/metro/pull/3309) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
