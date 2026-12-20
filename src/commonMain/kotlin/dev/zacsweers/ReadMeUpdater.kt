@@ -9,10 +9,12 @@ import kotlin.time.Instant
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.withContext
-import kotlinx.datetime.TimeZone
+import kotlinx.datetime.TimeZoneContext
 import kotlinx.datetime.toLocalDateTime
 import kotlinx.serialization.json.Json
 import nl.adaptivity.xmlutil.serialization.XML
+
+private val newYorkTimeZone = TimeZoneContext.System.get("America/New_York")
 
 class ReadMeUpdater {
 
@@ -133,6 +135,6 @@ class ReadMeUpdater {
 
   data class ActivityItem(val text: String, val timestamp: Instant) {
     override fun toString() =
-      "**${timestamp.toLocalDateTime(TimeZone.of("America/New_York")).date}** — $text"
+      "**${timestamp.toLocalDateTime(newYorkTimeZone).date}** — $text"
   }
 }
