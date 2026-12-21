@@ -4,6 +4,16 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-21** — opened PR [#3028](https://github.com/slackhq/circuit/pull/3028) to [slackhq/circuit](https://github.com/slackhq/circuit): "Fix the STAR and inbox desktop sample crashes on Compose 1.13"
+
+**2026-12-21** — opened PR [#3026](https://github.com/slackhq/circuit/pull/3026) to [slackhq/circuit](https://github.com/slackhq/circuit): "Add circuitx-route-tracer"
+
+**2026-12-21** — opened PR [#3025](https://github.com/slackhq/circuit/pull/3025) to [slackhq/circuit](https://github.com/slackhq/circuit): "Add an internal observer for the stack state of NavigableCircuitContent"
+
+**2026-12-21** — opened PR [#3024](https://github.com/slackhq/circuit/pull/3024) to [slackhq/circuit](https://github.com/slackhq/circuit): "Add circuitx-tracing"
+
+**2026-12-21** — opened PR [#3318](https://github.com/ZacSweers/metro/pull/3318) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid repeated lookups during graph generation"
+
 **2026-12-21** — merged PR [#3315](https://github.com/ZacSweers/metro/pull/3315) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use attributes to reuse information across FIR and IR"
 
 **2026-12-21** — merged PR [#3314](https://github.com/ZacSweers/metro/pull/3314) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Streamline some FIR/IR provider handlings"
@@ -13,16 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-21** — merged PR [#3317](https://github.com/ZacSweers/metro/pull/3317) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Gate the provider priority incremental test on Kotlin 2.4.0+"
 
 **2026-12-21** — merged PR [#3315](https://github.com/ZacSweers/metro/pull/3315) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use attributes to reuse information across FIR and IR"
-
-**2026-12-21** — merged PR [#3274](https://github.com/ZacSweers/metro/pull/3274) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share graph companions with other Kotlin compiler plugins"
-
-**2026-12-21** — merged PR [#3275](https://github.com/ZacSweers/metro/pull/3275) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Move the Kotlin 2.5.20 dev adapter to 8861"
-
-**2026-12-21** — closed issue [#3267](https://github.com/ZacSweers/metro/issues/3267) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Adopt `needsCompanionObject()` API"
-
-**2026-12-21** — merged PR [#3275](https://github.com/ZacSweers/metro/pull/3275) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Move the Kotlin 2.5.20 dev adapter to 8861"
-
-**2026-12-21** — merged PR [#3274](https://github.com/ZacSweers/metro/pull/3274) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share graph companions with other Kotlin compiler plugins"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
