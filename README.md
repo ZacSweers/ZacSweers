@@ -4,6 +4,14 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-20** — merged PR [#3291](https://github.com/ZacSweers/metro/pull/3291) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Make FIR caches session-safe and batch graph analysis across roots"
+
+**2026-12-20** — opened PR [#3312](https://github.com/ZacSweers/metro/pull/3312) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "I am once again de-flaking maven central"
+
+**2026-12-20** — commented on [#668](https://github.com/slackhq/compose-lints/issues/668#issuecomment-7898970931) in [slackhq/compose-lints](https://github.com/slackhq/compose-lints)
+
+**2026-12-20** — commented on [#668](https://github.com/slackhq/compose-lints/issues/668#issuecomment-7898963113) in [slackhq/compose-lints](https://github.com/slackhq/compose-lints)
+
 **2026-12-20** — closed issue [#3308](https://github.com/ZacSweers/metro/issues/3308) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Scoped binding loses its `DoubleCheck` when it's only reached through a `@Provides` `Map<K, () -> V>` (regression in 1.5.0)"
 
 **2026-12-20** — merged PR [#3311](https://github.com/ZacSweers/metro/pull/3311) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix scoped direct maps"
@@ -15,14 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-20** — merged PR [#3311](https://github.com/ZacSweers/metro/pull/3311) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix scoped direct maps"
 
 **2026-12-19** — created branch `automation/update-availability-50464787963` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-20** — reopened issue [#3308](https://github.com/ZacSweers/metro/issues/3308) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Scoped binding loses its `DoubleCheck` when it's only reached through a `@Provides` `Map<K, () -> V>` (regression in 1.5.0)"
-
-**2026-12-20** — commented on [#3308](https://github.com/ZacSweers/metro/issues/3308#issuecomment-7893528458) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-20** — opened PR [#121](https://github.com/inteliwear/sidepulse/pull/121) to [inteliwear/sidepulse](https://github.com/inteliwear/sidepulse): "Add setting for auto-update behavior"
-
-**2026-12-20** — merged PR [#717](https://github.com/ZacSweers/FieldSpottr/pull/717) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
