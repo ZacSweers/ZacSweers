@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-19** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-20** — merged PR [#3291](https://github.com/ZacSweers/metro/pull/3291) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Make FIR caches session-safe and batch graph analysis across roots"
 
 **2026-12-20** — opened PR [#3312](https://github.com/ZacSweers/metro/pull/3312) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "I am once again de-flaking maven central"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-09-28** — closed PR [#2896](https://github.com/ZacSweers/metro/pull/2896) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Reproduce JS/Wasm FIR hint deletion in Kotlin IC"
 
 **2026-12-20** — merged PR [#3311](https://github.com/ZacSweers/metro/pull/3311) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix scoped direct maps"
-
-**2026-12-19** — created branch `automation/update-availability-50464787963` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
