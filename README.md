@@ -4,25 +4,7 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-21** — unlabeled PR [#3275](https://github.com/ZacSweers/metro/pull/3275) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Move the Kotlin 2.5.20 dev adapter to 8861"
-
-**2026-12-21** — unlabeled PR [#3274](https://github.com/ZacSweers/metro/pull/3274) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share graph companions with other Kotlin compiler plugins"
-
-**2026-12-21** — opened PR [#3314](https://github.com/ZacSweers/metro/pull/3314) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share binding and provider rules across FIR and IR"
-
-**2026-12-21** — opened PR [#3313](https://github.com/ZacSweers/metro/pull/3313) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Generate local declarations before lowering graph calls"
-
-**2026-12-21** — merged PR [#719](https://github.com/ZacSweers/FieldSpottr/pull/719) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-21** — merged PR [#719](https://github.com/ZacSweers/FieldSpottr/pull/719) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-21** — merged PR [#3293](https://github.com/ZacSweers/metro/pull/3293) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use one Kotlin compiler adapter per compilation and simplify provider interop"
-
-**2026-12-21** — merged PR [#3292](https://github.com/ZacSweers/metro/pull/3292) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Simplify graph validation and preserve diagnostic navigation in IDEA"
-
-**2026-12-21** — merged PR [#3312](https://github.com/ZacSweers/metro/pull/3312) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "I am once again de-flaking maven central"
-
-**2026-12-19** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-21** — Could not load GitHub activity. Please check back later.
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
