@@ -4,7 +4,15 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-21** — opened PR [#3315](https://github.com/ZacSweers/metro/pull/3315) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Reuse contribution scopes and Circuit factory parameters in IR"
+**2026-12-21** — merged PR [#3315](https://github.com/ZacSweers/metro/pull/3315) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use attributes to reuse information across FIR and IR"
+
+**2026-12-21** — merged PR [#3314](https://github.com/ZacSweers/metro/pull/3314) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Streamline some FIR/IR provider handlings"
+
+**2026-12-21** — merged PR [#3317](https://github.com/ZacSweers/metro/pull/3317) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Gate the provider priority incremental test on Kotlin 2.4.0+"
+
+**2026-12-21** — merged PR [#3317](https://github.com/ZacSweers/metro/pull/3317) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Gate the provider priority incremental test on Kotlin 2.4.0+"
+
+**2026-12-21** — merged PR [#3315](https://github.com/ZacSweers/metro/pull/3315) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use attributes to reuse information across FIR and IR"
 
 **2026-12-21** — merged PR [#3274](https://github.com/ZacSweers/metro/pull/3274) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share graph companions with other Kotlin compiler plugins"
 
@@ -15,14 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-21** — merged PR [#3275](https://github.com/ZacSweers/metro/pull/3275) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Move the Kotlin 2.5.20 dev adapter to 8861"
 
 **2026-12-21** — merged PR [#3274](https://github.com/ZacSweers/metro/pull/3274) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share graph companions with other Kotlin compiler plugins"
-
-**2026-12-21** — opened PR [#3314](https://github.com/ZacSweers/metro/pull/3314) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Streamline some FIR/IR provider handlings"
-
-**2026-12-21** — opened PR [#3313](https://github.com/ZacSweers/metro/pull/3313) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Streamline IR pipeline"
-
-**2026-12-21** — merged PR [#719](https://github.com/ZacSweers/FieldSpottr/pull/719) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-21** — merged PR [#719](https://github.com/ZacSweers/FieldSpottr/pull/719) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
