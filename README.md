@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-21** — opened PR [#719](https://github.com/ZacSweers/FieldSpottr/pull/719) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-21** — merged PR [#3293](https://github.com/ZacSweers/metro/pull/3293) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use one Kotlin compiler adapter per compilation and simplify provider interop"
+
 **2026-12-21** — merged PR [#3292](https://github.com/ZacSweers/metro/pull/3292) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Simplify graph validation and preserve diagnostic navigation in IDEA"
 
 **2026-12-21** — merged PR [#3312](https://github.com/ZacSweers/metro/pull/3312) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "I am once again de-flaking maven central"
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-20** — commented on [#668](https://github.com/slackhq/compose-lints/issues/668#issuecomment-7898963113) in [slackhq/compose-lints](https://github.com/slackhq/compose-lints)
 
 **2026-12-20** — closed issue [#3308](https://github.com/ZacSweers/metro/issues/3308) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Scoped binding loses its `DoubleCheck` when it's only reached through a `@Provides` `Map<K, () -> V>` (regression in 1.5.0)"
-
-**2026-12-20** — merged PR [#3311](https://github.com/ZacSweers/metro/pull/3311) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix scoped direct maps"
-
-**2026-12-20** — commented on [#2896](https://github.com/ZacSweers/metro/pull/2896#issuecomment-7898741566) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
