@@ -4,6 +4,14 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-22** — merged PR [#721](https://github.com/ZacSweers/FieldSpottr/pull/721) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add SaveScope with current and skip to DataQuery.save"
+
+**2026-12-22** — opened PR [#3321](https://github.com/ZacSweers/metro/pull/3321) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Register compiler extensions through one API"
+
+**2026-12-22** — opened PR [#3320](https://github.com/ZacSweers/metro/pull/3320) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Plan graph layout before generating code"
+
+**2026-12-22** — merged PR [#721](https://github.com/ZacSweers/FieldSpottr/pull/721) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add SaveScope with current and skip to DataQuery.save"
+
 **2026-12-21** — merged PR [#1021](https://github.com/ZacSweers/MoshiX/pull/1021) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Fix stack overflow in reflective moshi-sealed factories for recursive types with object subtypes"
 
 **2026-12-21** — merged PR [#1021](https://github.com/ZacSweers/MoshiX/pull/1021) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Fix stack overflow in reflective moshi-sealed factories for recursive types with object subtypes"
@@ -15,14 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-21** — merged PR [#3319](https://github.com/ZacSweers/metro/pull/3319) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share annotation and contribution logic with IDE more"
 
 **2026-12-20** — closed PR [#715](https://github.com/ZacSweers/FieldSpottr/pull/715) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update dependency org.jetbrains.kotlinx:kotlinx-datetime to v0.9.0-0.6.x-compat"
-
-**2026-12-21** — merged PR [#1011](https://github.com/ZacSweers/MoshiX/pull/1011) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Revamp value classes"
-
-**2026-12-21** — merged PR [#720](https://github.com/ZacSweers/FieldSpottr/pull/720) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add Admission.RejectIfBusy as a shorthand for Reject(Unit)"
-
-**2026-12-21** — opened PR [#3030](https://github.com/slackhq/circuit/pull/3030) to [slackhq/circuit](https://github.com/slackhq/circuit): "Generate presenter factories in modules without Compose UI"
-
-**2026-12-21** — opened PR [#3029](https://github.com/slackhq/circuit/pull/3029) to [slackhq/circuit](https://github.com/slackhq/circuit): "Deliver answering navigator results to records shown in the background"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
