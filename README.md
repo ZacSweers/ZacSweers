@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-21** — opened PR [#1021](https://github.com/ZacSweers/MoshiX/pull/1021) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Fix stack overflow in reflective moshi-sealed factories for recursive types with object subtypes"
+
+**2026-12-21** — merged PR [#3313](https://github.com/ZacSweers/metro/pull/3313) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Streamline IR pipeline"
+
 **2026-12-21** — merged PR [#3318](https://github.com/ZacSweers/metro/pull/3318) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid repeated lookups during graph generation via attrs"
 
 **2026-12-21** — merged PR [#3319](https://github.com/ZacSweers/metro/pull/3319) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share annotation and contribution logic with IDE more"
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-21** — opened PR [#3029](https://github.com/slackhq/circuit/pull/3029) to [slackhq/circuit](https://github.com/slackhq/circuit): "Deliver answering navigator results to records shown in the background"
 
 **2026-12-21** — merged PR [#3319](https://github.com/ZacSweers/metro/pull/3319) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share annotation and contribution logic with IDE more"
-
-**2026-12-21** — merged PR [#720](https://github.com/ZacSweers/FieldSpottr/pull/720) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add Admission.RejectIfBusy as a shorthand for Reject(Unit)"
-
-**2026-12-21** — opened PR [#3028](https://github.com/slackhq/circuit/pull/3028) to [slackhq/circuit](https://github.com/slackhq/circuit): "Fix the STAR and inbox desktop sample crashes on Compose 1.13"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
