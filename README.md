@@ -4,25 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-22** — merged PR [#721](https://github.com/ZacSweers/FieldSpottr/pull/721) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add SaveScope with current and skip to DataQuery.save"
+**2026-12-22** — merged PR [#721](https://github.com/ZacSweers/FieldSpottr/pull/721) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
-**2026-12-22** — opened PR [#3321](https://github.com/ZacSweers/metro/pull/3321) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Register compiler extensions through one API"
+**2026-12-22** — opened PR [#3321](https://github.com/ZacSweers/metro/pull/3321) to [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-22** — opened PR [#3320](https://github.com/ZacSweers/metro/pull/3320) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Plan graph layout before generating code"
+**2026-12-22** — opened PR [#3320](https://github.com/ZacSweers/metro/pull/3320) to [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-22** — merged PR [#721](https://github.com/ZacSweers/FieldSpottr/pull/721) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add SaveScope with current and skip to DataQuery.save"
+**2026-12-22** — opened PR [#721](https://github.com/ZacSweers/FieldSpottr/pull/721) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
-**2026-12-21** — merged PR [#1021](https://github.com/ZacSweers/MoshiX/pull/1021) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Fix stack overflow in reflective moshi-sealed factories for recursive types with object subtypes"
+**2026-12-21** — merged PR [#1021](https://github.com/ZacSweers/MoshiX/pull/1021) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
 
-**2026-12-21** — merged PR [#1021](https://github.com/ZacSweers/MoshiX/pull/1021) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Fix stack overflow in reflective moshi-sealed factories for recursive types with object subtypes"
+**2026-12-21** — opened PR [#1021](https://github.com/ZacSweers/MoshiX/pull/1021) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX)
 
-**2026-12-21** — merged PR [#3313](https://github.com/ZacSweers/metro/pull/3313) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Streamline IR pipeline"
+**2026-12-21** — merged PR [#3313](https://github.com/ZacSweers/metro/pull/3313) to [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-21** — merged PR [#3318](https://github.com/ZacSweers/metro/pull/3318) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid repeated lookups during graph generation via attrs"
+**2026-12-21** — merged PR [#3318](https://github.com/ZacSweers/metro/pull/3318) to [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-21** — merged PR [#3319](https://github.com/ZacSweers/metro/pull/3319) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share annotation and contribution logic with IDE more"
+**2026-12-21** — merged PR [#3319](https://github.com/ZacSweers/metro/pull/3319) to [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-20** — closed PR [#715](https://github.com/ZacSweers/FieldSpottr/pull/715) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update dependency org.jetbrains.kotlinx:kotlinx-datetime to v0.9.0-0.6.x-compat"
+**2026-12-20** — closed PR [#715](https://github.com/ZacSweers/FieldSpottr/pull/715) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
