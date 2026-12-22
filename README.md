@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-22** — merged PR [#3322](https://github.com/ZacSweers/metro/pull/3322) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
+
+**2026-12-22** — merged PR [#3322](https://github.com/ZacSweers/metro/pull/3322) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
+
 **2026-12-22** — created branch `z/graphLoweringPlan` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-22** — merged PR [#722](https://github.com/ZacSweers/FieldSpottr/pull/722) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-22** — merged PR [#721](https://github.com/ZacSweers/FieldSpottr/pull/721) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add SaveScope with current and skip to DataQuery.save"
 
 **2026-12-21** — merged PR [#1021](https://github.com/ZacSweers/MoshiX/pull/1021) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Fix stack overflow in reflective moshi-sealed factories for recursive types with object subtypes"
-
-**2026-12-21** — merged PR [#1021](https://github.com/ZacSweers/MoshiX/pull/1021) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Fix stack overflow in reflective moshi-sealed factories for recursive types with object subtypes"
-
-**2026-12-21** — merged PR [#3313](https://github.com/ZacSweers/metro/pull/3313) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Streamline IR pipeline"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
