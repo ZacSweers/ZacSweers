@@ -4,7 +4,9 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-22** — opened PR [#722](https://github.com/ZacSweers/FieldSpottr/pull/722) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-12-22** — merged PR [#722](https://github.com/ZacSweers/FieldSpottr/pull/722) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-22** — merged PR [#722](https://github.com/ZacSweers/FieldSpottr/pull/722) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-22** — merged PR [#721](https://github.com/ZacSweers/FieldSpottr/pull/721) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add SaveScope with current and skip to DataQuery.save"
 
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-21** — merged PR [#3313](https://github.com/ZacSweers/metro/pull/3313) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Streamline IR pipeline"
 
 **2026-12-21** — merged PR [#3318](https://github.com/ZacSweers/metro/pull/3318) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid repeated lookups during graph generation via attrs"
-
-**2026-12-21** — merged PR [#3319](https://github.com/ZacSweers/metro/pull/3319) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share annotation and contribution logic with IDE more"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
