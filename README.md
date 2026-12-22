@@ -4,7 +4,9 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-21** — opened PR [#1021](https://github.com/ZacSweers/MoshiX/pull/1021) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Fix stack overflow in reflective moshi-sealed factories for recursive types with object subtypes"
+**2026-12-21** — merged PR [#1021](https://github.com/ZacSweers/MoshiX/pull/1021) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Fix stack overflow in reflective moshi-sealed factories for recursive types with object subtypes"
+
+**2026-12-21** — merged PR [#1021](https://github.com/ZacSweers/MoshiX/pull/1021) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Fix stack overflow in reflective moshi-sealed factories for recursive types with object subtypes"
 
 **2026-12-21** — merged PR [#3313](https://github.com/ZacSweers/metro/pull/3313) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Streamline IR pipeline"
 
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-21** — opened PR [#3030](https://github.com/slackhq/circuit/pull/3030) to [slackhq/circuit](https://github.com/slackhq/circuit): "Generate presenter factories in modules without Compose UI"
 
 **2026-12-21** — opened PR [#3029](https://github.com/slackhq/circuit/pull/3029) to [slackhq/circuit](https://github.com/slackhq/circuit): "Deliver answering navigator results to records shown in the background"
-
-**2026-12-21** — merged PR [#3319](https://github.com/ZacSweers/metro/pull/3319) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share annotation and contribution logic with IDE more"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
