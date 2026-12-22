@@ -4,7 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-22** — Could not load GitHub activity. Please check back later.
+**2026-12-22** — opened PR [#92](https://github.com/slackhq/EitherNet/pull/92) to [slackhq/EitherNet](https://github.com/slackhq/EitherNet): "Fix Detekt on JDK 27"
+
+**2026-12-22** — merged PR [#725](https://github.com/ZacSweers/FieldSpottr/pull/725) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Ignore kotlinx-datetime compat releases in Renovate"
+
+**2026-12-22** — merged PR [#2637](https://github.com/ZacSweers/CatchUp/pull/2637) to [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp): "Switch to the standard kotlinx-datetime 0.9.1 release"
+
+**2026-12-22** — merged PR [#2637](https://github.com/ZacSweers/CatchUp/pull/2637) to [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp): "Switch to the standard kotlinx-datetime 0.9.1 release"
+
+**2026-12-22** — merged PR [#417](https://github.com/ZacSweers/ZacSweers/pull/417) to [ZacSweers/ZacSweers](https://github.com/ZacSweers/ZacSweers): "Ignore kotlinx-datetime compat releases in Renovate"
+
+**2026-12-22** — closed PR [#724](https://github.com/ZacSweers/FieldSpottr/pull/724) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update dependency org.jetbrains.kotlinx:kotlinx-datetime to v0.9.1-0.6.x-compat"
+
+**2026-12-22** — merged PR [#2636](https://github.com/ZacSweers/CatchUp/pull/2636) to [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp): "Ignore kotlinx-datetime compat releases in Renovate"
+
+**2026-12-22** — merged PR [#2636](https://github.com/ZacSweers/CatchUp/pull/2636) to [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp): "Ignore kotlinx-datetime compat releases in Renovate"
+
+**2026-12-22** — merged PR [#725](https://github.com/ZacSweers/FieldSpottr/pull/725) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Ignore kotlinx-datetime compat releases in Renovate"
+
+**2026-12-22** — merged PR [#417](https://github.com/ZacSweers/ZacSweers/pull/417) to [ZacSweers/ZacSweers](https://github.com/ZacSweers/ZacSweers): "Ignore kotlinx-datetime compat releases in Renovate"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
