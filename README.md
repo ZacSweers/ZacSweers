@@ -4,25 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-21** — merged PR [#3318](https://github.com/ZacSweers/metro/pull/3318) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid repeated lookups during graph generation via attrs"
+
+**2026-12-21** — merged PR [#3319](https://github.com/ZacSweers/metro/pull/3319) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share annotation and contribution logic with IDE more"
+
+**2026-12-20** — closed PR [#715](https://github.com/ZacSweers/FieldSpottr/pull/715) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update dependency org.jetbrains.kotlinx:kotlinx-datetime to v0.9.0-0.6.x-compat"
+
+**2026-12-21** — merged PR [#1011](https://github.com/ZacSweers/MoshiX/pull/1011) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Revamp value classes"
+
+**2026-12-21** — merged PR [#720](https://github.com/ZacSweers/FieldSpottr/pull/720) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add Admission.RejectIfBusy as a shorthand for Reject(Unit)"
+
+**2026-12-21** — opened PR [#3030](https://github.com/slackhq/circuit/pull/3030) to [slackhq/circuit](https://github.com/slackhq/circuit): "Generate presenter factories in modules without Compose UI"
+
+**2026-12-21** — opened PR [#3029](https://github.com/slackhq/circuit/pull/3029) to [slackhq/circuit](https://github.com/slackhq/circuit): "Deliver answering navigator results to records shown in the background"
+
+**2026-12-21** — merged PR [#3319](https://github.com/ZacSweers/metro/pull/3319) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share annotation and contribution logic with IDE more"
+
+**2026-12-21** — merged PR [#720](https://github.com/ZacSweers/FieldSpottr/pull/720) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add Admission.RejectIfBusy as a shorthand for Reject(Unit)"
+
 **2026-12-21** — opened PR [#3028](https://github.com/slackhq/circuit/pull/3028) to [slackhq/circuit](https://github.com/slackhq/circuit): "Fix the STAR and inbox desktop sample crashes on Compose 1.13"
-
-**2026-12-21** — opened PR [#3026](https://github.com/slackhq/circuit/pull/3026) to [slackhq/circuit](https://github.com/slackhq/circuit): "Add circuitx-route-tracer"
-
-**2026-12-21** — opened PR [#3025](https://github.com/slackhq/circuit/pull/3025) to [slackhq/circuit](https://github.com/slackhq/circuit): "Add an internal observer for the stack state of NavigableCircuitContent"
-
-**2026-12-21** — opened PR [#3024](https://github.com/slackhq/circuit/pull/3024) to [slackhq/circuit](https://github.com/slackhq/circuit): "Add circuitx-tracing"
-
-**2026-12-21** — opened PR [#3318](https://github.com/ZacSweers/metro/pull/3318) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid repeated lookups during graph generation"
-
-**2026-12-21** — merged PR [#3315](https://github.com/ZacSweers/metro/pull/3315) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use attributes to reuse information across FIR and IR"
-
-**2026-12-21** — merged PR [#3314](https://github.com/ZacSweers/metro/pull/3314) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Streamline some FIR/IR provider handlings"
-
-**2026-12-21** — merged PR [#3317](https://github.com/ZacSweers/metro/pull/3317) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Gate the provider priority incremental test on Kotlin 2.4.0+"
-
-**2026-12-21** — merged PR [#3317](https://github.com/ZacSweers/metro/pull/3317) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Gate the provider priority incremental test on Kotlin 2.4.0+"
-
-**2026-12-21** — merged PR [#3315](https://github.com/ZacSweers/metro/pull/3315) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use attributes to reuse information across FIR and IR"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
