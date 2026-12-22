@@ -28,6 +28,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## On My Blog
 <!-- blog starts -->
+**2026-12-22** — [Parcelize goes KMP](https://www.zacsweers.dev/parcelize-goes-kmp/)
+
 **2026-11-05** — [Stop Sending Tall PR Stacks](https://www.zacsweers.dev/stop-sending-tall-pr-stacks/)
 
 **2026-06-29** — [How to Take an 11 Month Sabbatical](https://www.zacsweers.dev/how-to-take-an-11-month-sabbatical/)
@@ -45,8 +47,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-02-20** — [Re: Dependency Injection vs. Service Locators](https://www.zacsweers.dev/re-dependency-injection-vs-service-locators/)
 
 **2026-02-09** — [Where are all the staff+ Android product engineers?](https://www.zacsweers.dev/where-are-the-staf-android-product-engineers/)
-
-**2026-01-29** — [Sponsoring Metro](https://www.zacsweers.dev/sponsoring-metro/)
 <!-- blog ends -->
 _More on [zacsweers.dev](https://zacsweers.dev/)_
 </td></tr></table>
