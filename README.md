@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-22** — created branch `z/headerMode` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-22** — created branch `z/k2520` on [slackhq/EitherNet](https://github.com/slackhq/EitherNet)
+
 **2026-12-22** — created branch `z/tracing-extensions` on [slackhq/circuit](https://github.com/slackhq/circuit)
 
 **2026-12-23** — commented on [#3031](https://github.com/slackhq/circuit/pull/3031#issuecomment-8001011558) in [slackhq/circuit](https://github.com/slackhq/circuit)
