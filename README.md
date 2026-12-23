@@ -4,25 +4,7 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-22** — created branch `z/multibindingLayout` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-22** — created branch `z/datetime-standard` on [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp)
-
-**2026-12-23** — merged PR [#727](https://github.com/ZacSweers/FieldSpottr/pull/727) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-22** — created branch `z/ignore-datetime-compat` on [ZacSweers/ZacSweers](https://github.com/ZacSweers/ZacSweers)
-
-**2026-12-22** — created branch `z/k2520` on [slackhq/foundry](https://github.com/slackhq/foundry)
-
-**2026-12-23** — merged PR [#727](https://github.com/ZacSweers/FieldSpottr/pull/727) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-22** — created branch `z/ignore-datetime-compat` on [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp)
-
-**2026-12-22** — created branch `z/k2520` on [slackhq/slack-lints](https://github.com/slackhq/slack-lints)
-
-**2026-12-22** — created branch `z/event-listener-hooks` on [slackhq/circuit](https://github.com/slackhq/circuit)
-
-**2026-12-23** — merged PR [#3329](https://github.com/ZacSweers/metro/pull/3329) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Test compiler extension factories and FIR contribution lookups"
+**2026-12-23** — Could not load GitHub activity. Please check back later.
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
