@@ -7,12 +7,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-23** — commented on [#3031](https://github.com/slackhq/circuit/pull/3031#issuecomment-8001011558) in [slackhq/circuit](https://github.com/slackhq/circuit)
 
 **2026-12-22** — created branch `z/ignore-datetime-compat` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-22** — created branch `z/multibindingLayout` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-22** — created branch `z/datetime-standard` on [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp)
-
-**2026-12-23** — merged PR [#727](https://github.com/ZacSweers/FieldSpottr/pull/727) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
