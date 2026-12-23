@@ -4,7 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-23** — Could not load GitHub activity. Please check back later.
+**2026-12-22** — created branch `z/event-listener-hooks` on [slackhq/circuit](https://github.com/slackhq/circuit)
+
+**2026-12-23** — merged PR [#3329](https://github.com/ZacSweers/metro/pull/3329) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Test compiler extension factories and FIR contribution lookups"
+
+**2026-12-23** — merged PR [#3328](https://github.com/ZacSweers/metro/pull/3328) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Remove unreachable assisted factory code from contribution providers"
+
+**2026-12-22** — created branch `z/k2520` on [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp)
+
+**2026-12-23** — merged PR [#3329](https://github.com/ZacSweers/metro/pull/3329) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Test compiler extension factories and FIR contribution lookups"
+
+**2026-12-23** — merged PR [#3328](https://github.com/ZacSweers/metro/pull/3328) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Remove unreachable assisted factory code from contribution providers"
+
+**2026-12-23** — commented on [#3301](https://github.com/ZacSweers/metro/issues/3301#issuecomment-7980883735) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-23** — closed issue [#3301](https://github.com/ZacSweers/metro/issues/3301) on [ZacSweers/metro](https://github.com/ZacSweers/metro): "Multiple ContributesBindings loose their Priority"
+
+**2026-12-23** — merged PR [#3327](https://github.com/ZacSweers/metro/pull/3327) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Place multibinding helpers during graph layout"
+
+**2026-12-23** — commented on [#3031](https://github.com/slackhq/circuit/pull/3031#issuecomment-7980136877) in [slackhq/circuit](https://github.com/slackhq/circuit)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
