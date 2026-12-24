@@ -4,6 +4,18 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-24** — created branch `z/preserveFactorySignatures` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-24** — created branch `z/correctCompilerReports` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-24** — created branch `z/discoverCircuitFactories` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-24** — created branch `z/measureArtStartupModes` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-24** — created branch `z/matchContributionPriorities` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-24** — created branch `z/typeGenericGraphShards` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-24** — opened PR [#1023](https://github.com/ZacSweers/MoshiX/pull/1023) to [ZacSweers/MoshiX](https://github.com/ZacSweers/MoshiX): "Support inline value classes as moshi-sealed subtypes"
 
 **2026-12-24** — merged PR [#3338](https://github.com/ZacSweers/metro/pull/3338) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Validate and clean up graph extensions"
@@ -11,18 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-24** — merged PR [#3338](https://github.com/ZacSweers/metro/pull/3338) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Validate and clean up graph extensions"
 
 **2026-12-24** — merged PR [#3335](https://github.com/ZacSweers/metro/pull/3335) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Clean up reporting issues"
-
-**2026-12-24** — merged PR [#3336](https://github.com/ZacSweers/metro/pull/3336) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Share Circuit factory discovery/naming rules and report conflicts"
-
-**2026-12-24** — merged PR [#3337](https://github.com/ZacSweers/metro/pull/3337) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Optimize away redundant dependency scans"
-
-**2026-12-24** — created branch `z/resolveIdeBindingInputs` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-24** — created branch `z/preserveContributionIdentity` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-23** — created branch `z/preserveCrossModuleFactorySignatures` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-23** — created branch `z/specializeGenericGraphShards` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
