@@ -4,6 +4,14 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-24** — opened PR [#3334](https://github.com/ZacSweers/metro/pull/3334) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Misc fixes to align IDEA behavior with the compiler + caching fixes"
+
+**2026-12-24** — opened PR [#3333](https://github.com/ZacSweers/metro/pull/3333) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Resolve IDE bindings in the right module and refresh them after edits"
+
+**2026-12-24** — opened PR [#3332](https://github.com/ZacSweers/metro/pull/3332) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Remove unused providers and single-case dispatch"
+
+**2026-12-24** — opened PR [#3331](https://github.com/ZacSweers/metro/pull/3331) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Preserve generic types across graph shards"
+
 **2026-12-23** — created branch `z/removeUnusedAssistedProviders` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-22** — created branch `z/headerMode` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
