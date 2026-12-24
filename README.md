@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-23** — created branch `z/removeUnusedAssistedProviders` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-22** — created branch `z/headerMode` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-22** — created branch `z/k2520` on [slackhq/EitherNet](https://github.com/slackhq/EitherNet)
