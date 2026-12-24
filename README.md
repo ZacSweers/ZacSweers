@@ -4,25 +4,7 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-23** — created branch `z/preserveCrossModuleFactorySignatures` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-23** — created branch `z/specializeGenericGraphShards` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-23** — created branch `z/resolveProviderDefaults` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-23** — created branch `z/handleAssistedDefaults` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-24** — created branch `z/specializeSuspendFactoryCalls` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-24** — created branch `z/distinguishGeneratedNames` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-23** — created branch `z/reuseCircuitDiscovery` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-23** — created branch `z/boundCycleWiring` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-23** — created branch `z/skipHighlightNavigationLinks` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-23** — created branch `z/preserveGenericMultibindings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-24** — Could not load GitHub activity. Please check back later.
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
