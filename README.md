@@ -4,25 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-23** — created branch `z/reduceResolutionWork` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-23** — created branch `z/preserveCrossModuleFactorySignatures` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-22** — created branch `z/instrumentation` on [slackhq/circuit](https://github.com/slackhq/circuit)
+**2026-12-23** — created branch `z/specializeGenericGraphShards` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-22** — created branch `z-/vigilant-hamilton-13a8c2` on [slackhq/circuit](https://github.com/slackhq/circuit)
+**2026-12-23** — created branch `z/resolveProviderDefaults` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-23** — created branch `z/recognizeImplicitGraphUsages` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-23** — created branch `z/handleAssistedDefaults` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-23** — created branch `z/checkReceivingGraphDeclaration` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-24** — created branch `z/specializeSuspendFactoryCalls` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-23** — created branch `z/targetSmallerGraphHelpers` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-24** — created branch `z/distinguishGeneratedNames` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-23** — created branch `z/isolateDerivedBindingMatches` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-23** — created branch `z/reuseCircuitDiscovery` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-23** — created branch `z/deduplicatePendingBindings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-23** — created branch `z/boundCycleWiring` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-23** — created branch `z/mapKlibFactoryParameters` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-23** — created branch `z/skipHighlightNavigationLinks` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-23** — created branch `z/disambiguateContributionProviders` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-23** — created branch `z/preserveGenericMultibindings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
