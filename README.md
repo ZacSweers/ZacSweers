@@ -4,25 +4,21 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-23** — created branch `z/refreshUsageLabels` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-23** — created branch `z/resolveIdeaModuleBindings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-23** — created branch `z/specializeNestedSuspendFactories` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-23** — created branch `z/resolveGenericMultibindings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-23** — created branch `z/checkReceivingGraphType` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-23** — created branch `z/metroRecommended` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-23** — created branch `z/resolveGraphAliases` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-23** — created branch `z/honorGenericContributionPriorities` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-23** — created branch `z/invalidateAnnotatedConsumers` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-23** — created branch `z/distinguishMetadataDumpNames` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-25** — merged PR [#733](https://github.com/ZacSweers/FieldSpottr/pull/733) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-12-23** — created branch `z/compareRequestedBenchmarkRefs` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-25** — merged PR [#733](https://github.com/ZacSweers/FieldSpottr/pull/733) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-12-23** — created branch `z/fixGeneratedBenchmarkProjects` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-25** — created branch `z/bindsProviderReuse` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-25** — opened PR [#3341](https://github.com/ZacSweers/metro/pull/3341) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix duplicate provider field for `@Binds` providers"
-
-**2026-12-25** — merged PR [#3340](https://github.com/ZacSweers/metro/pull/3340) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Reduce SwitchingProvider allocations"
+**2026-12-23** — created branch `z/resolveObjectProviderDefaults` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
