@@ -18,9 +18,9 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 **2026-12-24** — commented on [#926](https://github.com/ZacSweers/metro/issues/926#issuecomment-8049615562) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-24** — created branch `z/correctCompilerReports` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
 **2026-12-24** — created branch `z/preserveFactorySignatures` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-24** — created branch `z/correctCompilerReports` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-24** — created branch `z/discoverCircuitFactories` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
