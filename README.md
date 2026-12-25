@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-25** — created branch `automation/update-availability-51754838792` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
 **2026-12-25** — merged PR [#3341](https://github.com/ZacSweers/metro/pull/3341) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix duplicate provider field for `@Binds` providers"
 
 **2026-12-24** — created branch `z/preserveMultibindingContents` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-23** — created branch `z/metroRecommended` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-23** — created branch `z/honorGenericContributionPriorities` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-23** — created branch `z/distinguishMetadataDumpNames` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
