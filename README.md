@@ -21,8 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-23** — created branch `z/resolveGenericMultibindings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-23** — created branch `z/metroRecommended` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-23** — created branch `z/honorGenericContributionPriorities` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
