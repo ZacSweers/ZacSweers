@@ -4,7 +4,9 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-25** — opened PR [#733](https://github.com/ZacSweers/FieldSpottr/pull/733) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-12-25** — merged PR [#733](https://github.com/ZacSweers/FieldSpottr/pull/733) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-25** — merged PR [#733](https://github.com/ZacSweers/FieldSpottr/pull/733) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-25** — created branch `z/bindsProviderReuse` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-24** — merged PR [#732](https://github.com/ZacSweers/FieldSpottr/pull/732) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Apply generated Gradle repository filters"
 
 **2026-12-24** — merged PR [#2638](https://github.com/ZacSweers/CatchUp/pull/2638) to [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp): "Apply generated Gradle repository filters"
-
-**2026-12-24** — merged PR [#3339](https://github.com/ZacSweers/metro/pull/3339) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Apply generated repository filters across Metro builds"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
