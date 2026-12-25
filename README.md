@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-24** — created branch `z/repository-filters` on [ZacSweers/CatchUp](https://github.com/ZacSweers/CatchUp)
+
 **2026-12-24** — merged PR [#3339](https://github.com/ZacSweers/metro/pull/3339) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Apply generated repository filters across Metro builds"
 
 **2026-12-24** — merged PR [#732](https://github.com/ZacSweers/FieldSpottr/pull/732) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Apply generated Gradle repository filters"
@@ -18,11 +20,9 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 **2026-12-24** — commented on [#926](https://github.com/ZacSweers/metro/issues/926#issuecomment-8049615562) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-24** — created branch `z/preserveFactorySignatures` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
 **2026-12-24** — created branch `z/correctCompilerReports` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-24** — created branch `z/discoverCircuitFactories` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-24** — created branch `z/preserveFactorySignatures` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
