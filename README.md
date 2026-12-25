@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-25** — opened PR [#3342](https://github.com/ZacSweers/metro/pull/3342) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep fields when assisted factories capture every provider at startup"
+
 **2026-12-25** — created branch `automation/update-availability-51754838792` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
 **2026-12-25** — merged PR [#3341](https://github.com/ZacSweers/metro/pull/3341) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix duplicate provider field for `@Binds` providers"
@@ -17,10 +19,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-24** — created branch `z/alignSetProviderReads` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-23** — created branch `z/resolveIdeaModuleBindings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-23** — created branch `z/resolveGenericMultibindings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-23** — created branch `z/metroRecommended` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
