@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-26** — created branch `z/miscUpdates` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-26** — created branch `automation/update-availability-51921262463` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
 **2026-12-26** — merged PR [#3348](https://github.com/ZacSweers/metro/pull/3348) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile graphs when injected method parameters change across modules"
@@ -19,8 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-26** — created branch `z/plainProvidesInputs` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-25** — created branch `z/indexedBindingCacheTmp` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-26** — merged PR [#734](https://github.com/ZacSweers/FieldSpottr/pull/734) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-26** — merged PR [#734](https://github.com/ZacSweers/FieldSpottr/pull/734) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 <!-- githubActivity ends -->
