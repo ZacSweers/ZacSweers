@@ -4,7 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-26** — Could not load GitHub activity. Please check back later.
+**2026-12-26** — merged PR [#734](https://github.com/ZacSweers/FieldSpottr/pull/734) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-26** — merged PR [#734](https://github.com/ZacSweers/FieldSpottr/pull/734) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-26** — merged PR [#3343](https://github.com/ZacSweers/metro/pull/3343) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid unnecessary providers for plain `@Provides` arguments in switches"
+
+**2026-12-26** — opened PR [#3345](https://github.com/ZacSweers/metro/pull/3345) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Prototype IndexedBindingCache for scoped bindings"
+
+**2026-12-26** — closed PR [#3342](https://github.com/ZacSweers/metro/pull/3342) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep fields when assisted factories capture every provider at startup"
+
+**2026-12-26** — merged PR [#3344](https://github.com/ZacSweers/metro/pull/3344) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update tested IDE versions + some repo infra updates"
+
+**2026-12-26** — merged PR [#3344](https://github.com/ZacSweers/metro/pull/3344) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update tested IDE versions + some repo infra updates"
+
+**2026-12-26** — merged PR [#3343](https://github.com/ZacSweers/metro/pull/3343) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid unnecessary providers for plain `@Provides` arguments in switches"
+
+**2026-12-25** — opened PR [#3342](https://github.com/ZacSweers/metro/pull/3342) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep fields when assisted factories capture every provider at startup"
+
+**2026-12-25** — created branch `automation/update-availability-51754838792` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
