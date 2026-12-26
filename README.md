@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-26** — merged PR [#3348](https://github.com/ZacSweers/metro/pull/3348) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile graphs when injected method parameters change across modules"
+
+**2026-12-26** — merged PR [#3348](https://github.com/ZacSweers/metro/pull/3348) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile graphs when injected method parameters change across modules"
+
 **2026-12-26** — opened PR [#3347](https://github.com/ZacSweers/metro/pull/3347) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update Kotlin/JS tooling and pin the Pillow ImageMath fix"
 
 **2026-12-26** — merged PR [#3346](https://github.com/ZacSweers/metro/pull/3346) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix shared assisted factory initialization and suspend dependencies"
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-26** — merged PR [#734](https://github.com/ZacSweers/FieldSpottr/pull/734) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-26** — merged PR [#3343](https://github.com/ZacSweers/metro/pull/3343) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid unnecessary providers for plain `@Provides` arguments in switches"
-
-**2026-12-26** — opened PR [#3345](https://github.com/ZacSweers/metro/pull/3345) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Prototype IndexedBindingCache for scoped bindings"
-
-**2026-12-26** — closed PR [#3342](https://github.com/ZacSweers/metro/pull/3342) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep fields when assisted factories capture every provider at startup"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
