@@ -14,9 +14,9 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 **2026-12-24** — created branch `z/reportBenchmarkComparisons` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-24** — created branch `z/measureJvmStartupPhases` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
 **2026-12-24** — created branch `z/alignSetProviderReads` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-24** — created branch `z/measureJvmStartupPhases` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
