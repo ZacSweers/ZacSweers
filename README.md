@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-26** — merged PR [#3350](https://github.com/ZacSweers/metro/pull/3350) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Reuse assisted factory instances"
+
+**2026-12-26** — merged PR [#3350](https://github.com/ZacSweers/metro/pull/3350) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Reuse assisted factory instances"
+
 **2026-12-26** — created branch `z/miscUpdates` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-26** — created branch `automation/update-availability-51921262463` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-26** — merged PR [#3346](https://github.com/ZacSweers/metro/pull/3346) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix shared assisted factory initialization and suspend dependencies"
 
 **2026-12-26** — created branch `z/plainProvidesInputs` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-25** — created branch `z/indexedBindingCacheTmp` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-26** — merged PR [#734](https://github.com/ZacSweers/FieldSpottr/pull/734) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
