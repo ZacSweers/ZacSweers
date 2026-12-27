@@ -4,6 +4,16 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-27** — commented on [#3369](https://github.com/ZacSweers/metro/pull/3369#issuecomment-8131978244) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-27** — closed PR [#3369](https://github.com/ZacSweers/metro/pull/3369) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use concrete types for scoped provider fields"
+
+**2026-12-27** — opened PR [#3370](https://github.com/ZacSweers/metro/pull/3370) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Limit getter size and reuse switching dispatchers"
+
+**2026-12-27** — opened PR [#3369](https://github.com/ZacSweers/metro/pull/3369) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use concrete types for scoped provider fields"
+
+**2026-12-27** — opened PR [#3368](https://github.com/ZacSweers/metro/pull/3368) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use typed delegates in DoubleCheck"
+
 **2026-12-27** — opened PR [#3367](https://github.com/ZacSweers/metro/pull/3367) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Chunk cycle delegate initialization"
 
 **2026-12-27** — merged PR [#3360](https://github.com/ZacSweers/metro/pull/3360) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep generic contributions in nullable multibindings"
@@ -11,16 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-27** — closed PR [#3364](https://github.com/ZacSweers/metro/pull/3364) to [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-27** — opened PR [#3364](https://github.com/ZacSweers/metro/pull/3364) to [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-27** — merged PR [#3359](https://github.com/ZacSweers/metro/pull/3359) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Require at least binary retention for qualifiers and scopes"
-
-**2026-12-27** — opened PR [#3363](https://github.com/ZacSweers/metro/pull/3363) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Preserve map value wrappers across extensions"
-
-**2026-12-27** — opened PR [#3362](https://github.com/ZacSweers/metro/pull/3362) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Preserve wrapped map values in generated factories"
-
-**2026-12-27** — opened PR [#3361](https://github.com/ZacSweers/metro/pull/3361) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Resolve inherited generic providers in the owning graph’s scope"
-
-**2026-12-27** — merged PR [#3360](https://github.com/ZacSweers/metro/pull/3360) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep generic contributions in nullable multibindings"
 
 **2026-12-27** — merged PR [#3359](https://github.com/ZacSweers/metro/pull/3359) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Require at least binary retention for qualifiers and scopes"
 <!-- githubActivity ends -->
