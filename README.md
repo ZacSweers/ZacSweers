@@ -4,7 +4,9 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-27** — opened PR [#3351](https://github.com/ZacSweers/metro/pull/3351) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Generate and bundle in baseline profiles"
+**2026-12-27** — merged PR [#3351](https://github.com/ZacSweers/metro/pull/3351) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Generate and bundle in baseline profiles"
+
+**2026-12-27** — merged PR [#3351](https://github.com/ZacSweers/metro/pull/3351) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Generate and bundle in baseline profiles"
 
 **2026-12-26** — created branch `z/dependabotUpdates` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-26** — created branch `z/miscUpdates` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-26** — created branch `automation/update-availability-51921262463` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-26** — merged PR [#3348](https://github.com/ZacSweers/metro/pull/3348) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile graphs when injected method parameters change across modules"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
