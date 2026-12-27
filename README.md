@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-26** — merged PR [#3347](https://github.com/ZacSweers/metro/pull/3347) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update Kotlin/JS tooling and pin the Pillow ImageMath fix"
+
 **2026-12-26** — merged PR [#3350](https://github.com/ZacSweers/metro/pull/3350) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Reuse assisted factory instances"
 
 **2026-12-26** — merged PR [#3350](https://github.com/ZacSweers/metro/pull/3350) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Reuse assisted factory instances"
@@ -16,13 +18,11 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 **2026-12-26** — merged PR [#3348](https://github.com/ZacSweers/metro/pull/3348) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile graphs when injected method parameters change across modules"
 
-**2026-12-26** — opened PR [#3347](https://github.com/ZacSweers/metro/pull/3347) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update Kotlin/JS tooling and pin the Pillow ImageMath fix"
+**2026-12-26** — merged PR [#3347](https://github.com/ZacSweers/metro/pull/3347) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update Kotlin/JS tooling and pin the Pillow ImageMath fix"
 
 **2026-12-26** — merged PR [#3346](https://github.com/ZacSweers/metro/pull/3346) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix shared assisted factory initialization and suspend dependencies"
 
 **2026-12-26** — merged PR [#3346](https://github.com/ZacSweers/metro/pull/3346) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix shared assisted factory initialization and suspend dependencies"
-
-**2026-12-26** — created branch `z/plainProvidesInputs` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
