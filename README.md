@@ -4,25 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-27** — merged PR [#3356](https://github.com/ZacSweers/metro/pull/3356) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile graphs when bindings for default arguments change"
+**2026-12-27** — opened PR [#3367](https://github.com/ZacSweers/metro/pull/3367) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Chunk cycle delegate initialization"
 
-**2026-12-27** — merged PR [#3356](https://github.com/ZacSweers/metro/pull/3356) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile graphs when bindings for default arguments change"
+**2026-12-27** — merged PR [#3360](https://github.com/ZacSweers/metro/pull/3360) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep generic contributions in nullable multibindings"
 
-**2026-12-27** — merged PR [#3351](https://github.com/ZacSweers/metro/pull/3351) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Generate and bundle in baseline profiles"
+**2026-12-27** — closed PR [#3364](https://github.com/ZacSweers/metro/pull/3364) to [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-27** — merged PR [#3351](https://github.com/ZacSweers/metro/pull/3351) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Generate and bundle in baseline profiles"
+**2026-12-27** — opened PR [#3364](https://github.com/ZacSweers/metro/pull/3364) to [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-26** — created branch `z/dependabotUpdates` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-27** — merged PR [#3359](https://github.com/ZacSweers/metro/pull/3359) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Require at least binary retention for qualifiers and scopes"
 
-**2026-12-27** — merged PR [#735](https://github.com/ZacSweers/FieldSpottr/pull/735) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-12-27** — opened PR [#3363](https://github.com/ZacSweers/metro/pull/3363) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Preserve map value wrappers across extensions"
 
-**2026-12-27** — merged PR [#735](https://github.com/ZacSweers/FieldSpottr/pull/735) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-12-27** — opened PR [#3362](https://github.com/ZacSweers/metro/pull/3362) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Preserve wrapped map values in generated factories"
 
-**2026-12-26** — merged PR [#3347](https://github.com/ZacSweers/metro/pull/3347) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update Kotlin/JS tooling and pin the Pillow ImageMath fix"
+**2026-12-27** — opened PR [#3361](https://github.com/ZacSweers/metro/pull/3361) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Resolve inherited generic providers in the owning graph’s scope"
 
-**2026-12-26** — merged PR [#3350](https://github.com/ZacSweers/metro/pull/3350) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Reuse assisted factory instances"
+**2026-12-27** — merged PR [#3360](https://github.com/ZacSweers/metro/pull/3360) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep generic contributions in nullable multibindings"
 
-**2026-12-26** — merged PR [#3350](https://github.com/ZacSweers/metro/pull/3350) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Reuse assisted factory instances"
+**2026-12-27** — merged PR [#3359](https://github.com/ZacSweers/metro/pull/3359) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Require at least binary retention for qualifiers and scopes"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
