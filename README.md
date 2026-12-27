@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-27** — merged PR [#3356](https://github.com/ZacSweers/metro/pull/3356) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile graphs when bindings for default arguments change"
+
+**2026-12-27** — merged PR [#3356](https://github.com/ZacSweers/metro/pull/3356) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile graphs when bindings for default arguments change"
+
 **2026-12-27** — merged PR [#3351](https://github.com/ZacSweers/metro/pull/3351) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Generate and bundle in baseline profiles"
 
 **2026-12-27** — merged PR [#3351](https://github.com/ZacSweers/metro/pull/3351) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Generate and bundle in baseline profiles"
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-26** — merged PR [#3350](https://github.com/ZacSweers/metro/pull/3350) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Reuse assisted factory instances"
 
 **2026-12-26** — merged PR [#3350](https://github.com/ZacSweers/metro/pull/3350) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Reuse assisted factory instances"
-
-**2026-12-26** — created branch `z/miscUpdates` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-26** — created branch `automation/update-availability-51921262463` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
