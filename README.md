@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-27** — created branch `z/finalIndexedRuntimeTuning` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-28** — opened PR [#3405](https://github.com/ZacSweers/metro/pull/3405) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Omit compiler options from graph metadata goldens"
+
 **2026-12-28** — merged PR [#3404](https://github.com/ZacSweers/metro/pull/3404) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Improve CI affected path logic"
 
 **2026-12-28** — merged PR [#3403](https://github.com/ZacSweers/metro/pull/3403) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Clean up sample warnings"
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-28** — merged PR [#3403](https://github.com/ZacSweers/metro/pull/3403) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Clean up sample warnings"
 
 **2026-12-27** — created branch `z/alignSetProviderReads` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-27** — created branch `z/resolveIdeaGenericContributions` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-28** — merged PR [#3397](https://github.com/ZacSweers/metro/pull/3397) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Skip the FIR graph extension scan when no plugin can add contributed factories"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
