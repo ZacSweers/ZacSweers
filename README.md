@@ -4,7 +4,15 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-28** — opened PR [#736](https://github.com/ZacSweers/FieldSpottr/pull/736) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-12-28** — merged PR [#736](https://github.com/ZacSweers/FieldSpottr/pull/736) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-28** — merged PR [#3363](https://github.com/ZacSweers/metro/pull/3363) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Preserve map value wrappers across extensions"
+
+**2026-12-28** — merged PR [#3383](https://github.com/ZacSweers/metro/pull/3383) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Invalidate graphs when upstream Dagger optional bindings change"
+
+**2026-12-28** — merged PR [#3377](https://github.com/ZacSweers/metro/pull/3377) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use factory helpers for inaccessible constructors and providers"
+
+**2026-12-28** — merged PR [#736](https://github.com/ZacSweers/FieldSpottr/pull/736) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-28** — merged PR [#3400](https://github.com/ZacSweers/metro/pull/3400) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Count the shared switching dispatcher in the chunked cycle test"
 
@@ -15,14 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-28** — merged PR [#3362](https://github.com/ZacSweers/metro/pull/3362) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Preserve wrapped map values in generated factories"
 
 **2026-12-28** — merged PR [#3386](https://github.com/ZacSweers/metro/pull/3386) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Track inherited accessors contributed to graph extensions"
-
-**2026-12-27** — created branch `z/defaultArgumentIc` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-28** — merged PR [#3375](https://github.com/ZacSweers/metro/pull/3375) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Read set contributions in the same order for providers and direct requests"
-
-**2026-12-28** — merged PR [#3376](https://github.com/ZacSweers/metro/pull/3376) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Preserve scoped parent entries in generic sets and maps"
-
-**2026-12-28** — merged PR [#3380](https://github.com/ZacSweers/metro/pull/3380) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile graphs when an injected object becomes a class"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
