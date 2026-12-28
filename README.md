@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-28** — opened PR [#736](https://github.com/ZacSweers/FieldSpottr/pull/736) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
 **2026-12-28** — merged PR [#3400](https://github.com/ZacSweers/metro/pull/3400) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Count the shared switching dispatcher in the chunked cycle test"
 
 **2026-12-28** — merged PR [#3378](https://github.com/ZacSweers/metro/pull/3378) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid a duplicate JVM signature for `@Inject fun members()`"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-28** — merged PR [#3376](https://github.com/ZacSweers/metro/pull/3376) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Preserve scoped parent entries in generic sets and maps"
 
 **2026-12-28** — merged PR [#3380](https://github.com/ZacSweers/metro/pull/3380) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile graphs when an injected object becomes a class"
-
-**2026-12-28** — merged PR [#3381](https://github.com/ZacSweers/metro/pull/3381) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep graph extension member lookups across incremental builds"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
