@@ -4,6 +4,18 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-27** — closed PR [#3389](https://github.com/ZacSweers/metro/pull/3389) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep reentrantCheck inline"
+
+**2026-12-27** — opened PR [#3389](https://github.com/ZacSweers/metro/pull/3389) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep reentrantCheck inline"
+
+**2026-12-27** — merged PR [#3361](https://github.com/ZacSweers/metro/pull/3361) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Resolve inherited generic providers in the owning graph’s scope"
+
+**2026-12-27** — merged PR [#3370](https://github.com/ZacSweers/metro/pull/3370) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Limit getter size and reuse switching dispatchers"
+
+**2026-12-27** — merged PR [#3368](https://github.com/ZacSweers/metro/pull/3368) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use typed delegates in DoubleCheck"
+
+**2026-12-27** — opened PR [#3386](https://github.com/ZacSweers/metro/pull/3386) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Track inherited accessors contributed to graph extensions"
+
 **2026-12-27** — merged PR [#3367](https://github.com/ZacSweers/metro/pull/3367) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Chunk cycle delegate initialization"
 
 **2026-12-27** — opened PR [#3385](https://github.com/ZacSweers/metro/pull/3385) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile Hilt consumers when upstream aggregation markers change components or appear"
@@ -11,18 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-26** — created branch `z/sharedAssistedTargets` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-27** — opened PR [#3384](https://github.com/ZacSweers/metro/pull/3384) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Track binding changes in nested, dynamic and upstream graph inputs"
-
-**2026-12-27** — opened PR [#3383](https://github.com/ZacSweers/metro/pull/3383) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Invalidate graphs when upstream Dagger optional bindings change"
-
-**2026-12-27** — opened PR [#3382](https://github.com/ZacSweers/metro/pull/3382) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Track inherited and direct accessors when merging contributions in IR"
-
-**2026-12-27** — opened PR [#3381](https://github.com/ZacSweers/metro/pull/3381) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep graph extension member lookups across incremental builds"
-
-**2026-12-27** — opened PR [#3380](https://github.com/ZacSweers/metro/pull/3380) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile graphs when an injected object becomes a class"
-
-**2026-12-27** — opened PR [#3379](https://github.com/ZacSweers/metro/pull/3379) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Resolve generic contribution priorities in IDEA"
-
-**2026-12-27** — opened PR [#3378](https://github.com/ZacSweers/metro/pull/3378) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid a duplicate JVM signature for `@Inject fun members()`"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
