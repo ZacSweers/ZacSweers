@@ -4,25 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-28** — opened PR [#3403](https://github.com/ZacSweers/metro/pull/3403) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Clean up sample warnings"
+
+**2026-12-27** — created branch `z/resolveIdeaGenericContributions` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-27** — created branch `z/alignSetProviderReads` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-28** — merged PR [#3397](https://github.com/ZacSweers/metro/pull/3397) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Skip the FIR graph extension scan when no plugin can add contributed factories"
+
+**2026-12-28** — merged PR [#3401](https://github.com/ZacSweers/metro/pull/3401) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Weekly cleanup: Remove unused internal helpers from the compiler and Gradle plugin"
+
 **2026-12-27** — created branch `z/typeDoubleCheckDelegates` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-28** — opened PR [#3401](https://github.com/ZacSweers/metro/pull/3401) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Weekly cleanup: Remove unused internal helpers from the compiler and Gradle plugin"
+**2026-12-28** — merged PR [#3401](https://github.com/ZacSweers/metro/pull/3401) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Weekly cleanup: Remove unused internal helpers from the compiler and Gradle plugin"
 
 **2026-12-28** — merged PR [#3398](https://github.com/ZacSweers/metro/pull/3398) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid linking qualified default requests to whole source files on the JVM"
 
 **2026-12-28** — merged PR [#736](https://github.com/ZacSweers/FieldSpottr/pull/736) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-28** — merged PR [#3363](https://github.com/ZacSweers/metro/pull/3363) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Preserve map value wrappers across extensions"
-
-**2026-12-28** — merged PR [#3383](https://github.com/ZacSweers/metro/pull/3383) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Invalidate graphs when upstream Dagger optional bindings change"
-
-**2026-12-28** — merged PR [#3377](https://github.com/ZacSweers/metro/pull/3377) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use factory helpers for inaccessible constructors and providers"
-
-**2026-12-28** — merged PR [#736](https://github.com/ZacSweers/FieldSpottr/pull/736) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-28** — merged PR [#3400](https://github.com/ZacSweers/metro/pull/3400) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Count the shared switching dispatcher in the chunked cycle test"
-
-**2026-12-28** — merged PR [#3378](https://github.com/ZacSweers/metro/pull/3378) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid a duplicate JVM signature for `@Inject fun members()`"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
