@@ -4,25 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-27** — opened PR [#3400](https://github.com/ZacSweers/metro/pull/3400) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Count the shared switching dispatcher in the chunked cycle test"
+**2026-12-28** — merged PR [#3362](https://github.com/ZacSweers/metro/pull/3362) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Preserve wrapped map values in generated factories"
 
-**2026-12-27** — opened PR [#3399](https://github.com/ZacSweers/metro/pull/3399) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Wait for the Metro tool window tree to load in the dumb mode recovery test"
+**2026-12-28** — merged PR [#3386](https://github.com/ZacSweers/metro/pull/3386) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Track inherited accessors contributed to graph extensions"
 
-**2026-12-27** — opened PR [#3398](https://github.com/ZacSweers/metro/pull/3398) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid linking qualified default requests to whole source files on the JVM"
+**2026-12-27** — created branch `z/defaultArgumentIc` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-27** — opened PR [#3397](https://github.com/ZacSweers/metro/pull/3397) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Skip the FIR graph extension scan when no plugin can add contributed factories"
+**2026-12-28** — merged PR [#3375](https://github.com/ZacSweers/metro/pull/3375) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Read set contributions in the same order for providers and direct requests"
 
-**2026-12-27** — closed PR [#3389](https://github.com/ZacSweers/metro/pull/3389) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep reentrantCheck inline"
+**2026-12-28** — merged PR [#3376](https://github.com/ZacSweers/metro/pull/3376) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Preserve scoped parent entries in generic sets and maps"
 
-**2026-12-27** — opened PR [#3389](https://github.com/ZacSweers/metro/pull/3389) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep reentrantCheck inline"
+**2026-12-28** — merged PR [#3380](https://github.com/ZacSweers/metro/pull/3380) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile graphs when an injected object becomes a class"
 
-**2026-12-27** — merged PR [#3361](https://github.com/ZacSweers/metro/pull/3361) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Resolve inherited generic providers in the owning graph’s scope"
+**2026-12-28** — merged PR [#3381](https://github.com/ZacSweers/metro/pull/3381) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep graph extension member lookups across incremental builds"
 
-**2026-12-27** — merged PR [#3370](https://github.com/ZacSweers/metro/pull/3370) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Limit getter size and reuse switching dispatchers"
+**2026-12-28** — merged PR [#3382](https://github.com/ZacSweers/metro/pull/3382) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Track inherited and direct accessors when merging contributions in IR"
 
-**2026-12-27** — merged PR [#3368](https://github.com/ZacSweers/metro/pull/3368) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Use typed delegates in DoubleCheck"
+**2026-12-28** — merged PR [#3384](https://github.com/ZacSweers/metro/pull/3384) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Track binding changes in nested, dynamic and upstream graph inputs"
 
-**2026-12-27** — opened PR [#3386](https://github.com/ZacSweers/metro/pull/3386) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Track inherited accessors contributed to graph extensions"
+**2026-12-28** — merged PR [#3379](https://github.com/ZacSweers/metro/pull/3379) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Resolve generic contribution priorities in IDEA"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
