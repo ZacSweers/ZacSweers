@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-28** — merged PR [#3399](https://github.com/ZacSweers/metro/pull/3399) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Wait for the Metro tool window tree to load in the dumb mode recovery test"
+
 **2026-12-28** — merged PR [#3362](https://github.com/ZacSweers/metro/pull/3362) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Preserve wrapped map values in generated factories"
 
 **2026-12-28** — merged PR [#3386](https://github.com/ZacSweers/metro/pull/3386) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Track inherited accessors contributed to graph extensions"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-28** — merged PR [#3382](https://github.com/ZacSweers/metro/pull/3382) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Track inherited and direct accessors when merging contributions in IR"
 
 **2026-12-28** — merged PR [#3384](https://github.com/ZacSweers/metro/pull/3384) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Track binding changes in nested, dynamic and upstream graph inputs"
-
-**2026-12-28** — merged PR [#3379](https://github.com/ZacSweers/metro/pull/3379) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Resolve generic contribution priorities in IDEA"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
