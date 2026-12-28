@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-27** — created branch `z/typeDoubleCheckDelegates` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-28** — opened PR [#3401](https://github.com/ZacSweers/metro/pull/3401) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Weekly cleanup: Remove unused internal helpers from the compiler and Gradle plugin"
 
 **2026-12-28** — merged PR [#3398](https://github.com/ZacSweers/metro/pull/3398) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid linking qualified default requests to whole source files on the JVM"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-28** — merged PR [#3400](https://github.com/ZacSweers/metro/pull/3400) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Count the shared switching dispatcher in the chunked cycle test"
 
 **2026-12-28** — merged PR [#3378](https://github.com/ZacSweers/metro/pull/3378) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid a duplicate JVM signature for `@Inject fun members()`"
-
-**2026-12-28** — merged PR [#3399](https://github.com/ZacSweers/metro/pull/3399) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Wait for the Metro tool window tree to load in the dumb mode recovery test"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
