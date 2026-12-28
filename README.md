@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-27** — opened PR [#3398](https://github.com/ZacSweers/metro/pull/3398) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid linking qualified default requests to whole source files on the JVM"
+
+**2026-12-27** — opened PR [#3397](https://github.com/ZacSweers/metro/pull/3397) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Skip the FIR graph extension scan when no plugin can add contributed factories"
+
 **2026-12-27** — closed PR [#3389](https://github.com/ZacSweers/metro/pull/3389) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep reentrantCheck inline"
 
 **2026-12-27** — opened PR [#3389](https://github.com/ZacSweers/metro/pull/3389) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep reentrantCheck inline"
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-27** — merged PR [#3367](https://github.com/ZacSweers/metro/pull/3367) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Chunk cycle delegate initialization"
 
 **2026-12-27** — opened PR [#3385](https://github.com/ZacSweers/metro/pull/3385) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile Hilt consumers when upstream aggregation markers change components or appear"
-
-**2026-12-26** — created branch `z/sharedAssistedTargets` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-27** — opened PR [#3384](https://github.com/ZacSweers/metro/pull/3384) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Track binding changes in nested, dynamic and upstream graph inputs"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
