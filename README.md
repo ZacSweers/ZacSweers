@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-28** — merged PR [#3400](https://github.com/ZacSweers/metro/pull/3400) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Count the shared switching dispatcher in the chunked cycle test"
+
+**2026-12-28** — merged PR [#3378](https://github.com/ZacSweers/metro/pull/3378) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid a duplicate JVM signature for `@Inject fun members()`"
+
 **2026-12-28** — merged PR [#3399](https://github.com/ZacSweers/metro/pull/3399) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Wait for the Metro tool window tree to load in the dumb mode recovery test"
 
 **2026-12-28** — merged PR [#3362](https://github.com/ZacSweers/metro/pull/3362) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Preserve wrapped map values in generated factories"
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-28** — merged PR [#3380](https://github.com/ZacSweers/metro/pull/3380) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile graphs when an injected object becomes a class"
 
 **2026-12-28** — merged PR [#3381](https://github.com/ZacSweers/metro/pull/3381) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Keep graph extension member lookups across incremental builds"
-
-**2026-12-28** — merged PR [#3382](https://github.com/ZacSweers/metro/pull/3382) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Track inherited and direct accessors when merging contributions in IR"
-
-**2026-12-28** — merged PR [#3384](https://github.com/ZacSweers/metro/pull/3384) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Track binding changes in nested, dynamic and upstream graph inputs"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
