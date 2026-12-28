@@ -4,25 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-28** — opened PR [#3403](https://github.com/ZacSweers/metro/pull/3403) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Clean up sample warnings"
+**2026-12-28** — merged PR [#3404](https://github.com/ZacSweers/metro/pull/3404) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Improve CI affected path logic"
 
-**2026-12-27** — created branch `z/resolveIdeaGenericContributions` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-28** — merged PR [#3403](https://github.com/ZacSweers/metro/pull/3403) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Clean up sample warnings"
+
+**2026-12-27** — created branch `z/containerMemberIc` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-28** — merged PR [#3385](https://github.com/ZacSweers/metro/pull/3385) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile Hilt consumers when upstream aggregation markers change components or appear"
+
+**2026-12-27** — created branch `z/chunkedCycleDispatcherInit` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-28** — merged PR [#3404](https://github.com/ZacSweers/metro/pull/3404) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Improve CI affected path logic"
+
+**2026-12-28** — merged PR [#3403](https://github.com/ZacSweers/metro/pull/3403) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Clean up sample warnings"
 
 **2026-12-27** — created branch `z/alignSetProviderReads` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
+**2026-12-27** — created branch `z/resolveIdeaGenericContributions` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-28** — merged PR [#3397](https://github.com/ZacSweers/metro/pull/3397) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Skip the FIR graph extension scan when no plugin can add contributed factories"
-
-**2026-12-28** — merged PR [#3401](https://github.com/ZacSweers/metro/pull/3401) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Weekly cleanup: Remove unused internal helpers from the compiler and Gradle plugin"
-
-**2026-12-27** — created branch `z/typeDoubleCheckDelegates` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-28** — merged PR [#3401](https://github.com/ZacSweers/metro/pull/3401) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Weekly cleanup: Remove unused internal helpers from the compiler and Gradle plugin"
-
-**2026-12-28** — merged PR [#3398](https://github.com/ZacSweers/metro/pull/3398) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Avoid linking qualified default requests to whole source files on the JVM"
-
-**2026-12-28** — merged PR [#736](https://github.com/ZacSweers/FieldSpottr/pull/736) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-28** — merged PR [#3363](https://github.com/ZacSweers/metro/pull/3363) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Preserve map value wrappers across extensions"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
