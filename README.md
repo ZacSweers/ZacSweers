@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-28** — created branch `z/warnings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
 **2026-12-27** — created branch `z/optionalBindingIc` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-27** — created branch `z/objectBindingIc` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
@@ -19,10 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-28** — merged PR [#3405](https://github.com/ZacSweers/metro/pull/3405) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Omit compiler options from graph metadata goldens"
 
 **2026-12-28** — merged PR [#3345](https://github.com/ZacSweers/metro/pull/3345) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Prototype IndexedBindingCache for scoped bindings"
-
-**2026-12-27** — created branch `z/finalIndexedRuntimeTuning` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-28** — merged PR [#3405](https://github.com/ZacSweers/metro/pull/3405) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Omit compiler options from graph metadata goldens"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
