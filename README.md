@@ -4,25 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-28** — merged PR [#3406](https://github.com/ZacSweers/metro/pull/3406) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Tighten contribution notes"
+
+**2026-12-28** — merged PR [#3406](https://github.com/ZacSweers/metro/pull/3406) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Tighten contribution notes"
+
+**2026-12-28** — created branch `z/smarterCi` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-28** — merged PR [#3405](https://github.com/ZacSweers/metro/pull/3405) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Omit compiler options from graph metadata goldens"
+
 **2026-12-28** — merged PR [#3345](https://github.com/ZacSweers/metro/pull/3345) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Prototype IndexedBindingCache for scoped bindings"
 
 **2026-12-27** — created branch `z/finalIndexedRuntimeTuning` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
-**2026-12-28** — opened PR [#3405](https://github.com/ZacSweers/metro/pull/3405) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Omit compiler options from graph metadata goldens"
+**2026-12-28** — merged PR [#3405](https://github.com/ZacSweers/metro/pull/3405) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Omit compiler options from graph metadata goldens"
 
 **2026-12-28** — merged PR [#3404](https://github.com/ZacSweers/metro/pull/3404) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Improve CI affected path logic"
 
 **2026-12-28** — merged PR [#3403](https://github.com/ZacSweers/metro/pull/3403) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Clean up sample warnings"
 
 **2026-12-27** — created branch `z/containerMemberIc` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-28** — merged PR [#3385](https://github.com/ZacSweers/metro/pull/3385) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Recompile Hilt consumers when upstream aggregation markers change components or appear"
-
-**2026-12-27** — created branch `z/chunkedCycleDispatcherInit` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-28** — merged PR [#3404](https://github.com/ZacSweers/metro/pull/3404) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Improve CI affected path logic"
-
-**2026-12-28** — merged PR [#3403](https://github.com/ZacSweers/metro/pull/3403) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Clean up sample warnings"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
