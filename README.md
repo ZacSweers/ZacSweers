@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-29** — opened PR [#745](https://github.com/ZacSweers/FieldSpottr/pull/745) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Make ClearPublicationTest wait for the watcher to start before it arms its barrier"
+
+**2026-12-29** — opened PR [#3408](https://github.com/ZacSweers/metro/pull/3408) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Add Lincheck race tests and a raceTest DSL for the runtime"
+
 **2026-12-29** — opened PR [#744](https://github.com/ZacSweers/FieldSpottr/pull/744) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add a model of the query's fetches"
 
 **2026-12-29** — opened PR [#743](https://github.com/ZacSweers/FieldSpottr/pull/743) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add a model of the action runner"
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-29** — merged PR [#3220](https://github.com/ZacSweers/metro/pull/3220) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Report duplicate implicit class keys against scoped entries inherited from a parent graph"
 
 **2026-12-29** — merged PR [#3213](https://github.com/ZacSweers/metro/pull/3213) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "[MEEP-2341] Report graph extension bindings that override inherited bindings"
-
-**2026-12-29** — merged PR [#3214](https://github.com/ZacSweers/metro/pull/3214) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Report parent binding overrides in IDEA graph validation"
-
-**2026-12-29** — closed PR [#515](https://github.com/ZacSweers/kotlin-compile-testing/pull/515) to [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing): "Restore initially unset system properties after compilation"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
