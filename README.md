@@ -4,21 +4,15 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-29** — merged PR [#737](https://github.com/ZacSweers/FieldSpottr/pull/737) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Big docs pass"
+
+**2026-12-29** — merged PR [#737](https://github.com/ZacSweers/FieldSpottr/pull/737) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Big docs pass"
+
 **2026-12-28** — created branch `z/warnings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-27** — created branch `z/optionalBindingIc` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-27** — created branch `z/objectBindingIc` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-27** — created branch `z/skipUnrelatedGraphExtensions` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-28** — merged PR [#3406](https://github.com/ZacSweers/metro/pull/3406) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Tighten contribution notes"
-
-**2026-12-28** — merged PR [#3406](https://github.com/ZacSweers/metro/pull/3406) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Tighten contribution notes"
-
-**2026-12-28** — created branch `z/smarterCi` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-28** — merged PR [#3405](https://github.com/ZacSweers/metro/pull/3405) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Omit compiler options from graph metadata goldens"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
