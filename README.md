@@ -4,6 +4,12 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-29** — closed PR [#515](https://github.com/ZacSweers/kotlin-compile-testing/pull/515) to [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing): "Restore initially unset system properties after compilation"
+
+**2026-12-29** — commented on [#515](https://github.com/ZacSweers/kotlin-compile-testing/pull/515#issuecomment-8193727339) in [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing)
+
+**2026-12-29** — commented on [#515](https://github.com/ZacSweers/kotlin-compile-testing/pull/515#issuecomment-8193612993) in [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing)
+
 **2026-12-29** — opened PR [#740](https://github.com/ZacSweers/FieldSpottr/pull/740) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add formal models for the data layer"
 
 **2026-12-29** — opened PR [#739](https://github.com/ZacSweers/FieldSpottr/pull/739) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add Lincheck model checking tests to data-core"
@@ -17,12 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-27** — created branch `z/graphExtensionMemberIc` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-27** — created branch `z/irMergedAccessorIc` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-29** — merged PR [#738](https://github.com/ZacSweers/FieldSpottr/pull/738) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-29** — merged PR [#738](https://github.com/ZacSweers/FieldSpottr/pull/738) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-27** — created branch `z/fixMemberInjectorSignature` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
