@@ -4,7 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-29** — Could not load GitHub activity. Please check back later.
+**2026-12-29** — created branch `z/docsPass` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
+**2026-12-29** — merged PR [#3220](https://github.com/ZacSweers/metro/pull/3220) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Report duplicate implicit class keys against scoped entries inherited from a parent graph"
+
+**2026-12-29** — merged PR [#3213](https://github.com/ZacSweers/metro/pull/3213) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "[MEEP-2341] Report graph extension bindings that override inherited bindings"
+
+**2026-12-29** — merged PR [#3214](https://github.com/ZacSweers/metro/pull/3214) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Report parent binding overrides in IDEA graph validation"
+
+**2026-12-29** — closed PR [#515](https://github.com/ZacSweers/kotlin-compile-testing/pull/515) to [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing): "Restore initially unset system properties after compilation"
+
+**2026-12-29** — commented on [#515](https://github.com/ZacSweers/kotlin-compile-testing/pull/515#issuecomment-8193727339) in [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing)
+
+**2026-12-29** — commented on [#515](https://github.com/ZacSweers/kotlin-compile-testing/pull/515#issuecomment-8193612993) in [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing)
+
+**2026-12-29** — opened PR [#740](https://github.com/ZacSweers/FieldSpottr/pull/740) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add formal models for the data layer"
+
+**2026-12-29** — opened PR [#739](https://github.com/ZacSweers/FieldSpottr/pull/739) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add Lincheck model checking tests to data-core"
+
+**2026-12-29** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
