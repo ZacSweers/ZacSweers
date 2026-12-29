@@ -4,7 +4,11 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-29** — opened PR [#738](https://github.com/ZacSweers/FieldSpottr/pull/738) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2026-12-27** — created branch `z/irMergedAccessorIc` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-29** — merged PR [#738](https://github.com/ZacSweers/FieldSpottr/pull/738) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-29** — merged PR [#738](https://github.com/ZacSweers/FieldSpottr/pull/738) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-27** — created branch `z/fixMemberInjectorSignature` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
