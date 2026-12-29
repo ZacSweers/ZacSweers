@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-29** — commented on [#3330](https://github.com/ZacSweers/metro/pull/3330#issuecomment-8198693622) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-24** — closed PR [#3330](https://github.com/ZacSweers/metro/pull/3330) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Warn when the compiler plugin runs on an unsupported Kotlin version"
+
 **2026-12-29** — created branch `z/docsPass` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
 **2026-12-29** — merged PR [#3220](https://github.com/ZacSweers/metro/pull/3220) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Report duplicate implicit class keys against scoped entries inherited from a parent graph"
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-29** — commented on [#515](https://github.com/ZacSweers/kotlin-compile-testing/pull/515#issuecomment-8193612993) in [ZacSweers/kotlin-compile-testing](https://github.com/ZacSweers/kotlin-compile-testing)
 
 **2026-12-29** — opened PR [#740](https://github.com/ZacSweers/FieldSpottr/pull/740) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add formal models for the data layer"
-
-**2026-12-29** — opened PR [#739](https://github.com/ZacSweers/FieldSpottr/pull/739) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add Lincheck model checking tests to data-core"
-
-**2026-12-29** — created branch `auto/update-ide-mappings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
