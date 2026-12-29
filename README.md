@@ -21,8 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-27** — created branch `z/awaitDumbModeTree` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-29** — merged PR [#737](https://github.com/ZacSweers/FieldSpottr/pull/737) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Big docs pass"
-
-**2026-12-29** — merged PR [#737](https://github.com/ZacSweers/FieldSpottr/pull/737) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Big docs pass"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
