@@ -4,25 +4,7 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-29** — merged PR [#3407](https://github.com/ZacSweers/metro/pull/3407) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2026-12-29** — merged PR [#3407](https://github.com/ZacSweers/metro/pull/3407) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2026-12-27** — created branch `z/graphExtensionMemberIc` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-27** — created branch `z/irMergedAccessorIc` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-29** — merged PR [#738](https://github.com/ZacSweers/FieldSpottr/pull/738) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-29** — merged PR [#738](https://github.com/ZacSweers/FieldSpottr/pull/738) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-27** — created branch `z/fixMemberInjectorSignature` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-27** — created branch `z/fixGraphPackageAccess` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-27** — created branch `z/limitExpressionSize` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-27** — created branch `z/useConcreteCacheFields` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-29** — Could not load GitHub activity. Please check back later.
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
