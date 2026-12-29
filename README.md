@@ -4,11 +4,21 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-29** — merged PR [#737](https://github.com/ZacSweers/FieldSpottr/pull/737) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Big docs pass"
+**2026-12-29** — opened PR [#738](https://github.com/ZacSweers/FieldSpottr/pull/738) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-27** — created branch `z/fixMemberInjectorSignature` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-27** — created branch `z/fixGraphPackageAccess` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-27** — created branch `z/limitExpressionSize` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-27** — created branch `z/useConcreteCacheFields` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-27** — created branch `z/awaitDumbModeTree` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-29** — merged PR [#737](https://github.com/ZacSweers/FieldSpottr/pull/737) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Big docs pass"
 
-**2026-12-28** — created branch `z/warnings` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-29** — merged PR [#737](https://github.com/ZacSweers/FieldSpottr/pull/737) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Big docs pass"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
