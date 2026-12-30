@@ -4,19 +4,7 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-30** — opened PR [#3421](https://github.com/ZacSweers/metro/pull/3421) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Improve IC for factory lookups"
-
-**2026-12-30** — opened PR [#3419](https://github.com/ZacSweers/metro/pull/3419) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update benchmarks"
-
-**2026-12-29** — created branch `z/data-core-race-fixes` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-29** — created branch `z/lean-pilots` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-29** — created branch `z/graphAnalysisFixes` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-29** — created branch `z/runtimeConcurrencyComments` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-29** — created branch `z/graphAnalysisSpecs` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-30** — Could not load GitHub activity. Please check back later.
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
