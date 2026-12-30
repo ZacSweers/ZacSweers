@@ -4,19 +4,7 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-29** — created branch `z/lean-pilots` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-29** — created branch `z/graphAnalysisFixes` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-29** — created branch `z/runtimeConcurrencyComments` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-29** — created branch `z/graphAnalysisSpecs` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-30** — merged PR [#752](https://github.com/ZacSweers/FieldSpottr/pull/752) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-30** — merged PR [#752](https://github.com/ZacSweers/FieldSpottr/pull/752) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-29** — created branch `z/lincheck-query` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+**2026-12-30** — Could not load GitHub activity. Please check back later.
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
