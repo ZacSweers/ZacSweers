@@ -21,8 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-29** — opened PR [#750](https://github.com/ZacSweers/FieldSpottr/pull/750) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add a model of the outbox's failed sends"
 
 **2026-12-29** — created branch `z/lean-query` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-29** — merged PR [#3416](https://github.com/ZacSweers/metro/pull/3416) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Correct the native init guard's comments and say who may call recordCloseFailure"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
