@@ -4,25 +4,7 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-29** — opened PR [#748](https://github.com/ZacSweers/FieldSpottr/pull/748) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add outbox and optimistic store race tests to data-core"
-
-**2026-12-29** — opened PR [#747](https://github.com/ZacSweers/FieldSpottr/pull/747) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Outbox retry fixes"
-
-**2026-12-29** — created branch `z/lincheck` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-29** — merged PR [#745](https://github.com/ZacSweers/FieldSpottr/pull/745) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Make ClearPublicationTest wait for the watcher to start before it arms its barrier"
-
-**2026-12-29** — merged PR [#745](https://github.com/ZacSweers/FieldSpottr/pull/745) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Make ClearPublicationTest wait for the watcher to start before it arms its barrier"
-
-**2026-12-29** — opened PR [#3408](https://github.com/ZacSweers/metro/pull/3408) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Lincheck prototyping"
-
-**2026-12-29** — opened PR [#744](https://github.com/ZacSweers/FieldSpottr/pull/744) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add a model of the query's fetches"
-
-**2026-12-29** — opened PR [#743](https://github.com/ZacSweers/FieldSpottr/pull/743) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add a model of the action runner"
-
-**2026-12-29** — opened PR [#741](https://github.com/ZacSweers/FieldSpottr/pull/741) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add query race tests to data-core"
-
-**2026-12-29** — commented on [#3330](https://github.com/ZacSweers/metro/pull/3330#issuecomment-8198693622) in [ZacSweers/metro](https://github.com/ZacSweers/metro)
+**2026-12-29** — Could not load GitHub activity. Please check back later.
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
