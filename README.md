@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-30** — opened PR [#752](https://github.com/ZacSweers/FieldSpottr/pull/752) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-29** — created branch `z/lincheck-query` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
 **2026-12-30** — merged PR [#751](https://github.com/ZacSweers/FieldSpottr/pull/751) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Outbox followup fixes"
 
 **2026-12-30** — merged PR [#751](https://github.com/ZacSweers/FieldSpottr/pull/751) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Outbox followup fixes"
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-29** — merged PR [#3416](https://github.com/ZacSweers/metro/pull/3416) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Correct the native init guard's comments and say who may call recordCloseFailure"
 
 **2026-12-29** — opened PR [#3415](https://github.com/ZacSweers/metro/pull/3415) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix analyzeMetroGraph crashes and report unused dependency cycles under full validation"
-
-**2026-12-29** — merged PR [#747](https://github.com/ZacSweers/FieldSpottr/pull/747) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Outbox retry fixes"
-
-**2026-12-29** — merged PR [#749](https://github.com/ZacSweers/FieldSpottr/pull/749) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Data-core race fixes"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
