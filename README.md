@@ -4,7 +4,25 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-30** — Could not load GitHub activity. Please check back later.
+**2026-12-29** — created branch `z/graphAnalysisSpecs` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
+
+**2026-12-30** — merged PR [#752](https://github.com/ZacSweers/FieldSpottr/pull/752) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-30** — merged PR [#752](https://github.com/ZacSweers/FieldSpottr/pull/752) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-29** — created branch `z/lincheck-query` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
+**2026-12-30** — merged PR [#751](https://github.com/ZacSweers/FieldSpottr/pull/751) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Outbox followup fixes"
+
+**2026-12-30** — merged PR [#751](https://github.com/ZacSweers/FieldSpottr/pull/751) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Outbox followup fixes"
+
+**2026-12-29** — opened PR [#750](https://github.com/ZacSweers/FieldSpottr/pull/750) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Add a model of the outbox's failed sends"
+
+**2026-12-29** — created branch `z/lean-query` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
+**2026-12-29** — merged PR [#3416](https://github.com/ZacSweers/metro/pull/3416) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Correct the native init guard's comments and say who may call recordCloseFailure"
+
+**2026-12-29** — merged PR [#749](https://github.com/ZacSweers/FieldSpottr/pull/749) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Data-core race fixes"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
