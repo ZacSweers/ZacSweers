@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-29** — created branch `z/lean-pilots` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
 **2026-12-29** — created branch `z/graphAnalysisFixes` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2026-12-29** — created branch `z/runtimeConcurrencyComments` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
@@ -15,10 +17,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-30** — merged PR [#752](https://github.com/ZacSweers/FieldSpottr/pull/752) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-29** — created branch `z/lincheck-query` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-30** — merged PR [#751](https://github.com/ZacSweers/FieldSpottr/pull/751) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Outbox followup fixes"
-
-**2026-12-30** — merged PR [#751](https://github.com/ZacSweers/FieldSpottr/pull/751) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Outbox followup fixes"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
