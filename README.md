@@ -21,8 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-29** — created branch `z/clear-publication-flake` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
 **2026-12-29** — created branch `z/lincheckRaceTests` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-30** — merged PR [#3421](https://github.com/ZacSweers/metro/pull/3421) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Improve IC for factory lookups"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
