@@ -21,8 +21,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-30** — merged PR [#3421](https://github.com/ZacSweers/metro/pull/3421) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Improve IC for factory lookups"
 
 **2026-12-30** — merged PR [#3421](https://github.com/ZacSweers/metro/pull/3421) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Improve IC for factory lookups"
-
-**2026-12-30** — opened PR [#3419](https://github.com/ZacSweers/metro/pull/3419) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update benchmarks"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
