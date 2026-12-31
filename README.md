@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-31** — opened PR [#753](https://github.com/ZacSweers/FieldSpottr/pull/753) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2026-12-29** — created branch `z/outbox-retry-fixes` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
 **2026-12-30** — created branch `z/outbox-rule-fixes` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
 **2026-12-29** — created branch `z/lean-outbox-failures` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-30** — opened PR [#3419](https://github.com/ZacSweers/metro/pull/3419) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update benchmarks"
 
 **2026-12-29** — created branch `z/data-core-race-fixes` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-29** — created branch `z/lean-pilots` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-29** — created branch `z/graphAnalysisFixes` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
