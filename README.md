@@ -19,8 +19,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-29** — created branch `z/lean-pilots` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
 **2026-12-29** — created branch `z/graphAnalysisFixes` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-29** — created branch `z/runtimeConcurrencyComments` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
