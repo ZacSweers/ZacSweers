@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2026-12-30** — created branch `z/outbox-rule-fixes` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+
 **2026-12-29** — created branch `z/lean-outbox-failures` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
 **2026-12-29** — created branch `z/clear-publication-flake` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
