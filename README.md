@@ -4,7 +4,9 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2027-01-01** — opened PR [#754](https://github.com/ZacSweers/FieldSpottr/pull/754) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+**2027-01-01** — merged PR [#754](https://github.com/ZacSweers/FieldSpottr/pull/754) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
+
+**2027-01-01** — merged PR [#754](https://github.com/ZacSweers/FieldSpottr/pull/754) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-31** — created branch `automation/update-availability-52931024465` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2026-12-31** — merged PR [#753](https://github.com/ZacSweers/FieldSpottr/pull/753) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2026-12-31** — merged PR [#753](https://github.com/ZacSweers/FieldSpottr/pull/753) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-29** — created branch `z/outbox-retry-fixes` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
