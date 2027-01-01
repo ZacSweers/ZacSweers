@@ -4,6 +4,10 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2027-01-01** — merged PR [#3426](https://github.com/ZacSweers/metro/pull/3426) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix idea-plugin test flake"
+
+**2027-01-01** — merged PR [#3426](https://github.com/ZacSweers/metro/pull/3426) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix idea-plugin test flake"
+
 **2027-01-01** — opened PR [#3425](https://github.com/ZacSweers/metro/pull/3425) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Support `@ContributesIntoSet` and `@ContributesIntoMap` on top-level functions"
 
 **2027-01-01** — merged PR [#3422](https://github.com/ZacSweers/metro/pull/3422) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix dependabot issues"
@@ -19,10 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2027-01-01** — merged PR [#754](https://github.com/ZacSweers/FieldSpottr/pull/754) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 
 **2027-01-01** — merged PR [#754](https://github.com/ZacSweers/FieldSpottr/pull/754) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-31** — created branch `automation/update-availability-52931024465` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-31** — merged PR [#3423](https://github.com/ZacSweers/metro/pull/3423) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix some IC issues"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
