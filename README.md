@@ -4,6 +4,18 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2027-01-01** — merged PR [#3429](https://github.com/ZacSweers/metro/pull/3429) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Improve testkit caching for KMP"
+
+**2027-01-01** — merged PR [#3428](https://github.com/ZacSweers/metro/pull/3428) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "fold matrix gen into classification"
+
+**2027-01-01** — merged PR [#3427](https://github.com/ZacSweers/metro/pull/3427) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Batch comment-only version mapping updates"
+
+**2027-01-01** — merged PR [#3429](https://github.com/ZacSweers/metro/pull/3429) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Improve testkit caching for KMP"
+
+**2027-01-01** — merged PR [#3428](https://github.com/ZacSweers/metro/pull/3428) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "fold matrix gen into classification"
+
+**2027-01-01** — merged PR [#3427](https://github.com/ZacSweers/metro/pull/3427) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Batch comment-only version mapping updates"
+
 **2027-01-01** — merged PR [#3426](https://github.com/ZacSweers/metro/pull/3426) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix idea-plugin test flake"
 
 **2027-01-01** — merged PR [#3426](https://github.com/ZacSweers/metro/pull/3426) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix idea-plugin test flake"
@@ -11,18 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2027-01-01** — opened PR [#3425](https://github.com/ZacSweers/metro/pull/3425) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Support `@ContributesIntoSet` and `@ContributesIntoMap` on top-level functions"
 
 **2027-01-01** — merged PR [#3422](https://github.com/ZacSweers/metro/pull/3422) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix dependabot issues"
-
-**2027-01-01** — merged PR [#3423](https://github.com/ZacSweers/metro/pull/3423) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix some IC issues"
-
-**2026-12-31** — created branch `z/dependabotMinimatchPillow` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2027-01-01** — merged PR [#3424](https://github.com/ZacSweers/metro/pull/3424) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2027-01-01** — merged PR [#3424](https://github.com/ZacSweers/metro/pull/3424) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update IDE version mappings"
-
-**2027-01-01** — merged PR [#754](https://github.com/ZacSweers/FieldSpottr/pull/754) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2027-01-01** — merged PR [#754](https://github.com/ZacSweers/FieldSpottr/pull/754) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
