@@ -4,25 +4,7 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2026-12-31** — opened PR [#3423](https://github.com/ZacSweers/metro/pull/3423) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix some IC issues"
-
-**2026-12-30** — created branch `automation/update-availability-52711529955` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-30** — created branch `z/updatedBenchmarks` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
-
-**2026-12-31** — merged PR [#3419](https://github.com/ZacSweers/metro/pull/3419) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Update benchmarks"
-
-**2026-12-31** — opened PR [#3422](https://github.com/ZacSweers/metro/pull/3422) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix dependabot issues"
-
-**2026-12-31** — merged PR [#753](https://github.com/ZacSweers/FieldSpottr/pull/753) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-31** — merged PR [#753](https://github.com/ZacSweers/FieldSpottr/pull/753) to [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr): "Update availability data"
-
-**2026-12-29** — created branch `z/outbox-retry-fixes` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-30** — created branch `z/outbox-rule-fixes` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
-
-**2026-12-29** — created branch `z/lean-outbox-failures` on [ZacSweers/FieldSpottr](https://github.com/ZacSweers/FieldSpottr)
+**2027-01-01** — Could not load GitHub activity. Please check back later.
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
