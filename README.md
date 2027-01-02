@@ -4,7 +4,13 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
-**2027-01-01** — opened PR [#3432](https://github.com/ZacSweers/metro/pull/3432) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Match injected function constructor visibility to the source function"
+**2027-01-02** — merged PR [#3433](https://github.com/ZacSweers/metro/pull/3433) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Small IR fixes"
+
+**2027-01-01** — merged PR [#3433](https://github.com/ZacSweers/metro/pull/3433) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Small IR fixes"
+
+**2027-01-01** — merged PR [#3432](https://github.com/ZacSweers/metro/pull/3432) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Match injected function constructor visibility to the source function"
+
+**2027-01-01** — merged PR [#3432](https://github.com/ZacSweers/metro/pull/3432) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Match injected function constructor visibility to the source function"
 
 **2027-01-01** — created branch `z/kmpTestkitCaching` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
@@ -17,12 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2027-01-01** — merged PR [#3429](https://github.com/ZacSweers/metro/pull/3429) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Improve testkit caching for KMP"
 
 **2027-01-01** — merged PR [#3428](https://github.com/ZacSweers/metro/pull/3428) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "fold matrix gen into classification"
-
-**2027-01-01** — merged PR [#3427](https://github.com/ZacSweers/metro/pull/3427) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Batch comment-only version mapping updates"
-
-**2027-01-01** — merged PR [#3426](https://github.com/ZacSweers/metro/pull/3426) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix idea-plugin test flake"
-
-**2027-01-01** — merged PR [#3426](https://github.com/ZacSweers/metro/pull/3426) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix idea-plugin test flake"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
