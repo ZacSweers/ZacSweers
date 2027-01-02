@@ -4,6 +4,8 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 
 ## GitHub Activity
 <!-- githubActivity starts -->
+**2027-01-01** — opened PR [#3432](https://github.com/ZacSweers/metro/pull/3432) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Match injected function constructor visibility to the source function"
+
 **2027-01-01** — created branch `z/kmpTestkitCaching` on [ZacSweers/metro](https://github.com/ZacSweers/metro)
 
 **2027-01-01** — merged PR [#3429](https://github.com/ZacSweers/metro/pull/3429) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Improve testkit caching for KMP"
@@ -21,8 +23,6 @@ Read [my blog](https://zacsweers.dev/) or follow me on places `@ZacSweers`.
 **2027-01-01** — merged PR [#3426](https://github.com/ZacSweers/metro/pull/3426) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix idea-plugin test flake"
 
 **2027-01-01** — merged PR [#3426](https://github.com/ZacSweers/metro/pull/3426) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Fix idea-plugin test flake"
-
-**2027-01-01** — opened PR [#3425](https://github.com/ZacSweers/metro/pull/3425) to [ZacSweers/metro](https://github.com/ZacSweers/metro): "Support `@ContributesIntoSet` and `@ContributesIntoMap` on top-level functions"
 <!-- githubActivity ends -->
 </td><td valign="top" width="40%">
 
